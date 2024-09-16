@@ -68,6 +68,8 @@ Based on these requirements, we ideated two potential design ideas to educate us
 ## Paper Prototype
 We created a paper prototype based on the second design idea. Its current internal working name is _Fabricate_.
 
+![Fabricate Paper Prototype](https://github.com/cfogd/DECO3500-Team5/blob/main/images/20240916_134747.jpg)
+
 # Next Steps
 
 Before the next stand-up milestone, we aim to:
