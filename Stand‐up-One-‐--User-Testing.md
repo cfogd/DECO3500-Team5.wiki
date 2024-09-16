@@ -14,7 +14,7 @@ For the teams first stand-up milestone, we wanted to gain insights through user 
 
 # Interviews
 
-For our [first stand-up](http://127.0.0.1:5500/standup_one/standup_one.html), we conducted in-person, open-ended interviews to better understand users in our domain space. Each team member conducted 3 interviews with users around university age that use social media regularly.
+For our first stand-up milestone, we conducted in-person, open-ended interviews to better understand users in our domain space. Each team member conducted 3 interviews with users around university age that use social media regularly.
 
 ## Questions
 
@@ -32,8 +32,6 @@ Intro: Thank you for taking the time to participate in this interview which is b
 9. What is the location where you see or receive fake news the most? Who is around you when you are in this situation?
 10. Have you ever seen fake news immediately shared to another person (person looking over shoulder, other person in the room, etc.)?
 
-## Transcripts
-
 The transcripts for our interviews can be found [here.](https://docs.google.com/document/d/1otKE2IL7OgOP02DEiCbCA_TNULlkFWBdVhf8oBd8iek/edit?usp=sharing)
 
 # Probe
@@ -48,6 +46,9 @@ The articles provided were sourced from:
 * https://library-nd.libguides.com/fakenews/examples
 * https://guides.library.pdx.edu/c.php?g=625347&p=4386301
 * https://news.com.au
+
+
+The results from this probe can be found [here.](https://docs.google.com/document/d/1laPpdXHKSCcnEpBeWOgGuzhGkzN-TCwKL7mTih4MW8M/edit?usp=sharing)
 
 # Findings
 
