@@ -1,4 +1,4 @@
-# Stand-up One Summary
+# Stand-up One - Summary
 
 At the current stage in the team's iterative design process, we have identified various issues with fake news, which we consider any intentional or otherwise misinformation presented as true. In particular, we are primarily focused on online fake news, such as on social media and news websites. Currently, we are working towards creating a prototype of a social and mobile system that reduced the negative impacts of fake news, and teaches users how to spot it. Our target user group is university-aged students that regularly use social media. For the first stand-up milestone, we aimed to:
 
