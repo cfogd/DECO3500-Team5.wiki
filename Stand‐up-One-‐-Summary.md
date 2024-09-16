@@ -8,7 +8,7 @@ At the current stage in the team's iterative design process, we have identified 
 
 # User Research
 
-We conducted [user testing](http://127.0.0.1:5500/standup_one/user_testing.html) in the form of interviews and probes with our target users to get a better idea of the domain and their views and opinions on fake news. For this round of user testing, we were not concerned with specific designs or prototypes; as a team, we decided we needed to get a better idea of fake news itself first. Overall, based on the responses of users, we found that:
+We conducted [user testing](https://github.com/cfogd/DECO3500-Team5/wiki/Stand%E2%80%90up-One-%E2%80%90--User-Testing) in the form of interviews and probes with our target users to get a better idea of the domain and their views and opinions on fake news. For this round of user testing, we were not concerned with specific designs or prototypes; as a team, we decided we needed to get a better idea of fake news itself first. Overall, based on the responses of users, we found that:
 
 * Fake news can be dangerous and lead to discourse between communities
 * When ​people's ​values align with a fake news article, ​they are more likely to share it ​and/or ​believe it
@@ -41,7 +41,9 @@ Based on these requirements, we ideated two potential design ideas to educate us
   * Difficult to create an interesting social experience
   * Does help users identify fake news outside of using the app (e.g. in physical news media like newspapers or magazines)
 
-2. Collaborative game where users are given a news story and must conduct individual research to confirm its authenticity
+<br>
+
+2. Collaborative game where users create fake news stories and must determine its authenticity
 * Can involve aspects where you make your own fake news and try to use it to trick your friends
 * Local and online multiplayer; location specific interactions
 * Could have a section on how to spot fake news that’s framed as how to succeed in the game, but it’s also applicable to real life
@@ -55,7 +57,7 @@ Based on these requirements, we ideated two potential design ideas to educate us
   * Some users may not take the game seriously and not learn anything from it
   * Somewhat lacks in originality - existing games such as "Bad News" and "Fake News: The Game" exist in the domain space
 
-# Prototype
+# Prototypes
 
 ## Inital Ideas
 
@@ -64,7 +66,7 @@ Based on these requirements, we ideated two potential design ideas to educate us
 * Create your own fake news - compete with other people to make their fake news more realistic - have to judge theirs and others to see who in their local area can guess the actual fake news. This could be done with subgenres or user topics of interest ie pets, plants, politicians, etc. Paper prototyping - people will have paper, pens, images to use.
 
 ## Paper Prototype
-We created a paper prototype based on the
+We created a paper prototype based on the second design idea. Its current internal working name is _Fabricate_.
 
 # Next Steps
 
