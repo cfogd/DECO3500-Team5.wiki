@@ -15,6 +15,6 @@ Welcome to the DECO3500 Team 5 wiki! Please find the list of available pages bel
 
 ### Stand-up Two (Week 10)
 
-### Exhibit (Week 13)
+### Tradeshow (Week 12)
 
 
