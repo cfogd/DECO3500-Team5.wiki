@@ -29,8 +29,8 @@ Intro: Thank you for taking the time to participate in this interview which is b
 6. Have you ever shared news that aligns with your social identity, even if you weren't sure it was true? Why?
 7. How critical are you of information you come across online? What steps do you take to verify this information?
 8. Do you actively participate in any online communities? e.g., social media groups or pages. If so, describe your online community; their values, interests, chat method, and how often people are in that space.
-What is the location where you see or receive fake news the most? Who is around you when you are in this situation?
-9. Have you ever seen fake news immediately shared to another person (person looking over shoulder, other person in the room talking to, etc.)?
+9. What is the location where you see or receive fake news the most? Who is around you when you are in this situation?
+10. Have you ever seen fake news immediately shared to another person (person looking over shoulder, other person in the room, etc.)?
 
 ## Transcripts
 
@@ -53,4 +53,4 @@ The articles provided were sourced from:
 
 Overall, we gained various valuable insights from our interviews and probes. We analysed all of the responses in the [Miro Board](https://miro.com/app/board/uXjVKhDkT10=/) below:
 
-<iframe src="https://miro.com/app/live-embed/uXjVKhDkT10=/?moveToViewport=-2674,-1873,6164,3175&embedId=782736748797" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+![User Testing Analysis Miro Board](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/user_miro.jpg)
