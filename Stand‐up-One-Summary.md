@@ -1,0 +1,76 @@
+# Stand-up One Summary
+
+At the current stage in the team's iterative design process, we have identified various issues with fake news, which we consider any intentional or otherwise misinformation presented as true. In particular, we are primarily focused on online fake news, such as on social media and news websites. Currently, we are working towards creating a prototype of a social and mobile system that reduced the negative impacts of fake news, and teaches users how to spot it. Our target user group is university-aged students that regularly use social media. For the first stand-up milestone, we aimed to:
+
+* Better understand our target users
+* Learn about users' preconceptions of fake news and their experiences with it
+* Create a low-fidelity prototype of a design idea to be explored
+
+## User Research
+
+We conducted [user testing](http://127.0.0.1:5500/standup_one/user_testing.html) in the form of interviews and probes with our target users to get a better idea of the domain and their views and opinions on fake news. For this round of user testing, we were not concerned with specific designs or prototypes; as a team, we decided we needed to get a better idea of fake news itself first. Overall, based on the responses of users, we found that:
+
+* Fake news can be dangerous and lead to discourse between communities
+* When ​people's ​values align with a fake news article, ​they are more likely to share it ​and/or ​believe it
+* The same news can have different ways of being interpreted depending on values and identity
+* Not everyone wants to put in the time to fact check everything they share
+* Not all fake news is bad - e.g. satire can be funny, people enjoy sharing it to laugh at it
+* A lot of fake news is spread between family and friends online (e.g. Facebook)
+
+## Experience Requirements
+
+Based on our findings from user research, our chosen social and mobile concept should:
+
+1. Assist users with identifying false news stories through detection OR teaching users how to fact check statements for themselves
+2. Separate user’s individual identity and bias from news
+3. Facilitate a social and collaborative experience that is location specific
+
+## Design Ideas
+
+Based on these requirements, we ideated two potential design ideas to educate users on fake news:
+
+1. Pop-up that notifies you if an article is likely to be true or not
+* Eye tracking - keeps up with the reader, prevents extra distractions, makes the reader read more of the text so they are not ignoring context
+* Uses colour codes to create clarity for users
+* Ability to rank statements or a scale of true to false
+* **Pros**
+  * Very accurate detection
+  * Easy to use
+  * Ideal for users who simply never want to see fake news again
+* **Cons**
+  * Difficult to create an interesting social experience
+  * Does help users identify fake news outside of using the app (e.g. in physical news media like newspapers or magazines)
+
+2. Collaborative game where users are given a news story and must conduct individual research to confirm its authenticity
+* Can involve aspects where you make your own fake news and try to use it to trick your friends
+* Local and online multiplayer; location specific interactions
+* Could have a section on how to spot fake news that’s framed as how to succeed in the game, but it’s also applicable to real life
+* Games could be themed, e.g. political, science, social, etc.
+* **Pros**
+  * Could create meaningful and playful social experiences while teaching important lessons
+  * Teaches users how to fact check sources for themselves beyond using this application
+* **Cons** 
+  * Requires continuous engagement from users to learn how to identify fake news
+  * Users could still be exposed to and believe fake news
+  * Some users may not take the game seriously and not learn anything from it
+  * Somewhat lacks in originality - existing games such as "Bad News" and "Fake News: The Game" exist in the domain space
+
+## Prototyping
+
+### Inital Ideas
+
+* Simulated system - paper prototype - user reads along a sentence (eye line is acted out by the user pointing to the words they are reading) and then when they get to the statement a pop-up post it not is places on the screen so the user knows that part of the statement is correct
+* True or false game - paper prototype - get sorting into piles of true or false, timer, accuracy rate compete against friends
+* Create your own fake news - compete with other people to make their fake news more realistic - have to judge theirs and others to see who in their local area can guess the actual fake news. This could be done with subgenres or user topics of interest ie pets, plants, politicians, etc. Paper prototyping - people will have paper, pens, images to use.
+
+### Paper Prototype
+We created a paper prototype based on the
+
+## Next Steps
+
+Before the next stand-up milestone, we aim to:
+
+* Refine our design ideas based on user and academic research
+* Work towards higher-fidelity prototypes
+* Complete further user testing such as interviews and probes with these prototypes
+* Conduct more research into the solution space
