@@ -1,6 +1,4 @@
-# Stand-up One - User Testing
-
-## Aims
+# Aims
 
 For the teams first stand-up milestone, we wanted to gain insights through user testing on:
 
@@ -14,11 +12,11 @@ For the teams first stand-up milestone, we wanted to gain insights through user 
 8. How would users get others to believe their fake news?
 9. How critical users are about the information they come across online?
 
-## Interviews
+# Interviews
 
 For our [first stand-up](http://127.0.0.1:5500/standup_one/standup_one.html), we conducted in-person, open-ended interviews to better understand users in our domain space. Each team member conducted 3 interviews with users around university age that use social media regularly.
 
-### Questions
+## Questions
 
 Intro: Thank you for taking the time to participate in this interview which is being conducted as part of DECO3500 (Social and Mobile Computing). Our project is focused on fake news, specifically why and how people share fake news online. There will be 11 questions, and the interview will last around 10 - 20 minutes. Please answer each question honestly and in as much detail as possible. The results from this interview will be used for our project, however your identity will remain confidential. If you decide at any point you no longer wish to participate in this interview, please let me know. Before we begin, do you have any questions?
 
@@ -34,11 +32,11 @@ Intro: Thank you for taking the time to participate in this interview which is b
 What is the location where you see or receive fake news the most? Who is around you when you are in this situation?
 9. Have you ever seen fake news immediately shared to another person (person looking over shoulder, other person in the room talking to, etc.)?
 
-### Transcripts
+## Transcripts
 
 The transcripts for our interviews can be found [here.](https://docs.google.com/document/d/1otKE2IL7OgOP02DEiCbCA_TNULlkFWBdVhf8oBd8iek/edit?usp=sharing)
 
-## Probes
+# Probe
 
 We used the following probe on users:
 
@@ -51,6 +49,8 @@ The articles provided were sourced from:
 * https://guides.library.pdx.edu/c.php?g=625347&p=4386301
 * https://news.com.au
 
-## Findings
+# Findings
 
 Overall, we gained various valuable insights from our interviews and probes. We analysed all of the responses in the [Miro Board](https://miro.com/app/board/uXjVKhDkT10=/) below:
+
+<iframe src="https://miro.com/app/live-embed/uXjVKhDkT10=/?moveToViewport=-2674,-1873,6164,3175&embedId=782736748797" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
