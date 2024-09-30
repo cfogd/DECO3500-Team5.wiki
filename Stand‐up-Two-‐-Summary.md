@@ -13,3 +13,11 @@ Our current concept for a social and mobile fake news game is Fabricate, a balde
 6. The ranking is displayed after each round, and so is each players vote for each article.
 8. After each round, players can read the original article that was edited.
 9. Each game is 5 rounds, and the winner is the player with the most points. If there are multiple players winning with the same amount of points, there will be a tiebreaker round until a definite winner is decided.
+
+# Requirements
+
+Overall, our prototypes need to:
+1. Facilitate a social and mobile experience. This will be implemented through collaboration and competition in each round, and each player needing to be in the same country for news articles to be relevant to them, making each game location-specific.
+2. Teach users how to identify and fact-check fake news while being fun, engaging and meaningful.
+3. Be functional and well designed to create seamless interaction experiences.
+4. Have an accessible form that is simple to use but achieves our functionality and design goals.
