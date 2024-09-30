@@ -1,3 +1,17 @@
+# Aims
+Last milestone, we identified the following aims for stand-up two:
+* Refine our design idea based on user and academic research
+* Work towards higher-fidelity prototypes
+* Complete further user testing such as interviews and probes with these prototypes
+* Conduct more research into the solution space
+
+To achieve this aims, we planned to complete the following leading up to the second stand-up:
+1. Conduct research into the solution space, and gain ideas for functionality and design
+2. Refine our design concept based on this research
+3. Create higher-fidelity prototypes based on the design with functional elements
+4. Complete user testing sessions with these prototypes
+5. Outline and compile our work on the wiki
+
 # Overview
 
 Our current concept for a social and mobile fake news game is Fabricate, a balderdash-style bluffing party game. It is a mobile application that can facilitate 2 - 10 players, either in person or online. 
