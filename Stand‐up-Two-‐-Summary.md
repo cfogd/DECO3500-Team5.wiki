@@ -17,7 +17,7 @@ Our current concept for a social and mobile fake news game is Fabricate, a balde
 # Requirements
 
 Overall, our prototypes need to:
-1. Facilitate a social and mobile experience. This will be implemented through collaboration and competition in each round, and each player needing to be in the same country for news articles to be relevant to them, making each game location-specific.
+1. Facilitate social and mobile experiences. This will be implemented through collaboration and competition in each round, and each player needing to be in the same country for news articles to be relevant to them, making each game location-specific.
 2. Teach users how to identify and fact-check fake news while being fun, engaging and meaningful.
 3. Be functional and well designed to create seamless interaction experiences.
 4. Have an accessible form that is simple to use but achieves our functionality and design goals.
