@@ -15,9 +15,9 @@ Our current concept for a social and mobile fake news game is Fabricate, a balde
 3. If players submitted an article that was flagged, they have 30 seconds to argue that it is real.
 4. Players then have 5 seconds to change their vote if they wish. 
 5. The winner of the round is the person who scored the most points. Points are awarded as follows:
-   a. 1 point for correctly voting for each true article
-   b. 1 point if anyone voted that your fake article was true
-   c. 1 point is given by each player to who they thought was the most convincing
+    a. 1 point for correctly voting for each true article
+    b. 1 point if anyone voted that your fake article was true
+    c. 1 point is given by each player to who they thought was the most convincing
 6. The ranking is displayed after each round, and so is each players vote for each article.
 8. After each round, players can read the original article that was edited.
 
