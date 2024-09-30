@@ -8,7 +8,18 @@ For the second stand-up milestone, in relation to our prototypes, we aimed to:
 
 # Design concept
 
-Our current concept for a social and mobile fake news game is Fabricate, a balderdash-style bluffing party game. It is a mobile application that can facilitate 2 - 10 players, either in person or online. At the start of each round, each players is given two news stories to pick from, and certain players must change the story to make it fake. Players then must go through each article and flag it if they think it has been edited. If players submitted an article that was flagged, they have 30 seconds to argue that it is real. Players then have 5 seconds to change their vote if they wish. The winner of the round is the person who has guessed the most correct. This ranking is displayed, and so was the true/ false voting per article. You also get points for fooling other players the best. Players can see what the original that got turned into the fake for each player, and players can vote on who to give an extra point to based on who was the most convincing.
+Our current concept for a social and mobile fake news game is Fabricate, a balderdash-style bluffing party game. It is a mobile application that can facilitate 2 - 10 players, either in person or online. 
+
+1. At the start of each round, each players is given two news stories to pick from, and certain players must change the story to make it fake. 
+2. Players then must go through each article and flag it if they think it has been edited. 
+3. If players submitted an article that was flagged, they have 30 seconds to argue that it is real.
+4. Players then have 5 seconds to change their vote if they wish. 
+5. The winner of the round is the person who scored the most points. Points are awarded as follows:
+   a. 1 point for correctly voting for each true article
+   b. 1 point if anyone voted that your fake article was true
+   c. 1 point is given by each player to who they thought was the most convincing
+6. The ranking is displayed after each round, and so is each players vote for each article.
+8. After each round, players can read the original article that was edited.
 
 # Initial Prototype
 
