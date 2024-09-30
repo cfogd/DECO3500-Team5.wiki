@@ -16,4 +16,6 @@ Based on this concept, we began creating an initial paper prototype to form the 
 
 ![Fabricate paper prototype 1](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.1.jpg)
 
+![Fabricate paper prototype 2](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.2.jpg)
+
 
