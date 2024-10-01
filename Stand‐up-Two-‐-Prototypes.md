@@ -40,6 +40,43 @@ Based on our concept and its requirements and form, our prototypes needed to rep
 * Flagging articles
 * Social features (e.g., text chat and voice chat for online games)
 
+# Existing Solutions
+
+1. Bad News
+The bad news game is a tycoon that puts you in the role as a fake news creator, you try to gain followers and credibility by posting fake news and learning 6 misinformation tactics used in real life (e.g. impersonation, fearmongering)
+
+**Pros**
+* Teaches users about real techniques used to create and spread fake news to help teach them how to identify it
+* Put into a funny context so that users enjoy the game while learning
+* Game ‘converses’ with users about fake news and how to create it to help them learn
+* Clean UI, easy to use and understand
+
+**Cons**
+* Not a social game - single player
+* Not location or context specific
+* Could be argued that the game helps people to spread fake news, however I think this is fine as it is already public knowledge and is used in a context to educate people
+* Can only be played once
+
+2. Libertas Veritas 
+Libertas Veritas is an interactive narrative game, designed to get you thinking about misinformation and propaganda. Users are presented with many choices, the goal is not to win but to discover the different possible endings.
+
+**Pros**
+* Interactive game where you need to think about misinformation, how its spread and its real world consequence
+
+**Cons**
+* Text heavy game, can be easily distracted
+* Single player, no social aspects
+* Very fictional which can be good since it is a game, however it is hard to relate to or easily learn from it 
+
+3. Fakey 
+Fakey is a game that tries to teach media literacy and study how people interact with misinformation. It gives them a simulated news feed with articles, some coming from legitimate news sources and some from sites that post false or misleading reports. In the game, users need to inspect each article in the feed, look at the image, headlines, and description to decide whether it's credible. If they think it's credible they can share or like it, and if they dont trust it they can fact-check it. 
+
+# User Needs
+We also identified key findings from user and academic research, and how our concept will address them:
+|Key Finding|How we will address it|
+|-----------|----------------------|
+
+
 # Initial Prototype
 
 Based on our concept, we began creating an initial paper prototype to form the basis for functionality and design. This prototype aimed to be higher fidelity and more explicit than the prototype from our previous milestone. We wanted it to better represent the completed application based on our refined concept.
