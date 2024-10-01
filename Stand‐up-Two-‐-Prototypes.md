@@ -73,9 +73,19 @@ Fakey is a game that tries to teach media literacy and study how people interact
 
 # User Needs
 We also identified key findings from user and academic research, and how our concept will address them:
-|Key Finding|How we will address it|
-|-----------|----------------------|
-| Fake news can be dangerous and lead to discourse between communities|By educating people about fake news, they will hopefully be more critical and less likely to believe it, leading to less dangerous situations|
+
+| Key finding from research | How we will address it |
+|---|---|
+| Fake news can be dangerous and lead to discourse between communities | By educating people about fake news, they will hopefully be more critical and less likely to believe it, leading to less dangerous situations |
+| When people's values align with fake news articles, they are more likely to share it and/or believe it | By getting people to compare articles and try to identify a fake one, they will need to be more critical of articles even if they align with what they believe. This solution aims to make people more wary of what they read even if they agree with it at face value |
+| Not everyone wants to put in the time to fact check everything they share | Although people may not want to fact check everything, it is important for them to be able to identify if something looks fishy just by looking or reading over it. By teaching them tactics to review and create fake news, individuals will be more likely to learn how to identify fake news easier |
+| Not much media literacy in identifying fake news is taught | This solution will provide and new and fun way to be more literate in identifying fake news |
+| Negative news sells, it spreads quickly and people can profit off of it | By learning the consequences of contributing to the spread of negative news, users will be less likely to share it as frequently |
+| The same news can have different ways of being interpreted depending on values and identity | The game will teach people that variations in wording and portrayal of a story can change greatly depending on who is writing it. They will be taught the importance of looking at various perspectives in order to gain the full story |
+| A lot of fake news is spread between family and friends online | By creating a game that users can play with family and friends, they can all discuss and learn the importance of being more critical of the information you come across online |
+| Many people relate fake news to politics or the media | Will teach people why they need to be critical of fake news related to these topics, but also that there is more fake news than just what relates to politics or fear mongering |
+| Many people primarily use common sense to verify a news article and do not do further research | Although common sense is good and can be used to identify fake news, people can be gullible or have moments of vulnerability where they do not realise the information they are sharing is false. By providing them with tools to become more confident in identifying fake news, this can be prevented |
+| Not all fake news is bad - e.g. satire can be funny, people enjoy sharing absurd fake news for a laugh | We play into this with our game, creating a fun way to share and create fake news that can be funny but also deceiving to both be entertaining and help them learn and be more critical |
 
 
 # Initial Prototype
