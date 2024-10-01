@@ -14,7 +14,7 @@ To achieve this aims, we planned to complete the following leading up to the sec
 
 # Overview
 
-Our current concept for a social and mobile fake news game is Fabricate, a balderdash-style bluffing party game. It is a mobile application that can facilitate 2 - 10 players, either in person or online. 
+Our current concept for a social and mobile project is _Fabricate_, a balderdash-style game with a focus on fake news. It is a mobile application that can facilitate 2 - 10 players, either in person or online. 
 
 1. At the start of each round, each players is given two news stories to pick from, and certain players must change the story to make it fake. 
 2. Players then must go through each article and flag it if they think it has been edited. 
@@ -30,8 +30,11 @@ Our current concept for a social and mobile fake news game is Fabricate, a balde
 
 # Requirements
 
-Overall, our prototypes need to:
+Overall, our concept needs to:
 1. Facilitate social and mobile experiences. This will be implemented through collaboration and competition in each round, and each player needing to be in the same country for news articles to be relevant to them, making each game location-specific.
 2. Teach users how to identify and fact-check fake news while being fun, engaging and meaningful.
 3. Be functional and well designed to create seamless interaction experiences.
 4. Have an accessible form that is simple to use but achieves our functionality and design goals.
+
+# Prototypes
+
