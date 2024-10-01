@@ -76,7 +76,7 @@ We also identified key findings from user and academic research, and how our con
 |Key Finding|How we will address it|
 |-----------|----------------------|
 | Fake news can be dangerous and lead to discourse between communities|By educating people about fake news, they will hopefully be more critical and less likely to believe it, leading to less dangerous situations|
-|----------------------------------|
+
 
 # Initial Prototype
 
