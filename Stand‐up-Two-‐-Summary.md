@@ -58,5 +58,8 @@ In summary, based oil the results of this user test, we found that:
 ## Prototype Testing
 We also conducted think aloud user testing with the aforementioned prototype on Figma. This involved asking users to go through each page of the prototype while voicing any thoughts, opinions and concerns along the way. 
 
+# Aims for Next Milestone
+* 
+
 
 
