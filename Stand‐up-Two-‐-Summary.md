@@ -50,9 +50,9 @@ Below is a graph summarising the accuracy of users in detecting the authenticity
 ![Fake news sorting activity accuracy graph](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/sorting_graph.png)
 
 ### Results
-In summary, based oil the results of this user test, we found that:
+In summary, based on the results of this user test, we found that:
 * Users needed to be provided with a structure that makes the articles look official. This will remove some of the impact of existing bias of the test users, and have the users focus more on the content of the article.
-* Images are a key feature in determining the authenticity of an article’s contents. To increase the difficulty of the game, users could have the image removed. However, to keep the image aspect in the game, users need to be able to tailor the image the way they will edit the text of the article summary. Images that do not match the subject of the text immediately stand out to the users as suspicious, so it would make the game too easy if they do not have the ability to change the images.
+* Users place a lot of emphasis on images when determining the authenticity of an article’s contents. To increase the difficulty of the game, users could have the image removed. However, to keep the image aspect in the game, users need to be able to tailor the image the way they will edit the text of the article summary. Images that do not match the subject of the text immediately stand out to the users as suspicious, so it would make the game too easy if they do not have the ability to change the images.
 * Users should be able to edit all text to make sure the text does not seem generated. Between the title and article summary there needs to be cohesion.
 
 ## Prototype Testing
