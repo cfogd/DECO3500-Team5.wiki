@@ -144,3 +144,27 @@ Article Number | Group 1 | Group 2 | Group 3 | Group 4 | Group 5
 17 | Correct | Correct | Correct | Incorrect | Correct
 
 # Analysis of Results
+
+* Groups with higher collaboration had a higher success rate.
+* English comprehension plays a major part in distinguishing the article as true or false. Non-native English speakers had a much harder time and were less accurate, the more comfortable with the language the higher the rate of correct designation
+* A lot of value went towards having articles with authors, having names associated with them gave credibility
+* Images played a large part in the sorting of the articles. If the user did not feel that the images were relevant they would assume the article was false.
+* A lot of the decision making, because the topics of the articles were largely unfamiliar to the test users, was justified by user prior knowledge and logic.
+* An observed issue was when the user’s knowledge was outdated or based on stereotypes, seen when the user came across the article on the retirees driving through China when based on their knowledge train was more popular.
+* When article titles were very generic, it was hard for the user to decide because it was similar to what they have seen before, or logically they believe it could happen.
+* There were mixed reactions to articles that were unknown to the user, some assumed they were false if they did not know while other assumed true.
+* Test users were immediately suspicious if the article title was too broad, unspecific, or sensationalist.
+* Test users were suspicious if the article title was worded to stand out or be dramatic, or if the layout of the article was similar to what they had seen on clickbait websites or advertisements. This immediately made the article less credible, and because of the wording or look the test users never (after reading the article) moved the articles into the true category.
+* Users took more time on the articles without images.
+* Test users commented on an article seeming to be ‘AI generated’ because the article title was a bit ridiculous. Test users associated the ridiculous, and attention grabbing articles with AI, leading the test users to categorise the article as fake.
+
+# Impact of user testing:
+* Project users needed to be provided with a structure that makes the articles look official. This will remove some of the impact of existing bias of the test users, and have the users focus more on the content of the article.
+* Images are a key feature in determining the authenticity of an article’s contents. To increase the difficulty of the game users could have the image removed. However, to keep the image aspect in the game, users need to be able to tailor the image the way they will edit the text of the article summary. Images that do not match the subject of the text immediately stand out to the users as suspicious, so it would make the game too easy if they do not have the ability to change the images.
+* Users should be able to edit all text to make sure the text does not seem generated. Between the title and article summary there needs to be cohesion.
+
+
+# Features to include into game:
+1. Structure for the user to fill in the blank almost
+1. Ability to change images - existing image bank, AI generated images, search for images, etc.
+1. Text editing - title, overview statement
