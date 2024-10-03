@@ -17,10 +17,28 @@ Additional stakeholders include: news stations and content creators. These two g
 4. Reduce the amount of fake news re-sharing to decrease the amount of fake news that is viewed as acceptable to have in circulation. Fake news has less credibility if it is not reshared. Resharing gives it power, support, and when receiving a shared post it sends the message that the sender supports or backs the article. We want people to be less interested in sharing fake news in the long run.
 
 # Identification of Unethical Situations in Our Design
+There are a many ways our game could be used for malicious intentions, and many unintended uses. This section will identify a series of issues that could arise from the usage of _Fabricate_ .
 
+* People using the game to teach software how to create more believable fake news.
+* People could use topics discussed as ideas for taking points and share the fake news by choice.
+* If people were to hack into the app they could falsify information and lead people to learn incorrect ways to identify fake news. This would defeat the original purpose of the game.
+* Teach people to create fake news _and_ make it more believable.
+* The game promotes lying and deceit which may challenge the values of some users.
+* People learning how to make fake news more attention grabbing, make their own, and spread fake news.
+* People spend to much time on the game, which has an impact on the user's real world life.
+* People could believe they, after playing the game, know how to detect fake news and become complacent when it comes to fake news.
+* The game ends up placing more spotlight on fake news in a too positive light - for entertainment purposes - which would again defeat the original goals of the game to reduce the amount of fake news, and fake news propagation in online communities.
 
+# What We Take Responsibility For
+1. Providing correct learning information - it is honest, would lead to the ideal end result game being credible, and useful.
+2. Prevent hacking - protect the game and idea, maintain the integrity, keep information and data from the user private. This will be done by not collecting or storing any identifiable data from the users.
+3. Make people dislike fake news rather than see find entertaining the spread of it. This would meet the goals of the project, keep people safer, and make it a behaviour so fake news does not propagate through communities. We will be doing this by not allowing fake news created in the game to leave the game.
+4. Filtering and banning. We will reduce the amount of inappropriate or offensive material to the user, thus reducing the likelihood of it being further developed. We will do this in particular when it come to images. We have decided that the users will not be able to change the image from the article. This will force the users to be smarter with how they alter the news to make it correct, but also prevents the uploading of content from users into the system.
 
-
+# What We Will Not Take Responsibility For
+1. Users overcoming filters. As we are only creating prototypes we will not be able to cover all the users could create, therefore, we will only be able to filter some things.
+2. Banning players from the game. We find that it is more important to teach people how to detect fake news, and at this stage we could not implement a ban on players to an effective extent.
+3. Bias of the real news sources provided in the game. The news that will be provided to the users is real, and as it is written by human authors it will be hard to remove the wording biases that will normally exist.
 
 
 
