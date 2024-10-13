@@ -1,6 +1,6 @@
 We used the 'Designing Mobile Experiences for Collocated Interaction' Framework to evaluate our problem and our solution space. It is a relational framework, looking at design perspectives on the technology, social experience, time/temporal experience, and physical/digital matters of spacial movement. From our evaluation we found:
 
-## Social:
+## Social
 **What is the focus of users social actions?** <br>
 The focus of our users social actions is to be communicative and competitive. Users will be versing each other in a party game where they will need to talk to each other and come to conclusions about what is fake news and what is real news, they will need to deceive each other in a playful manner.
 
@@ -10,7 +10,7 @@ Users will first simultaneously forge their own fake news, they will then come t
 **What is the framing of the solution? What is the social 'situation' where the activities are carried out?**<br>
 Ideally, users will play this game together in a communal environment where they can easily talk to one another and discuss the articles they are viewing. The aim is for individuals to have a fun, competitive and social interaction where they can compete with friends to deceive each other while learning how to detect fake news
 
-## Technological:
+## Technological
 **How will users interact with technology?**<br>
 Users will interact with a personal device to write a fake news story and vote for which stories are fake or true. Users can also read a shared screen which displays each story for each user to vote on.
 
@@ -30,7 +30,7 @@ This will be determined after user testing, but having some form of time limit o
 **What makes the game go onto the next page?**<br>
 The game will have multiple phases, users will have time to choose an article to forge, forge the article and then there will be roounds to vote on whether each article is true or not
 
-## Spatial:
+## Spatial
 **Are the users able to have the location specific articles change if they change location?**<br>
 Yes, if users have played the game before in a different location, the next time they play the location specific articles will be different.
 
