@@ -7,3 +7,8 @@ Our solution to this issue is a mobile game that has been designed to help teach
 
 This allows people to train their ability to identify false information through anchoring off their competitiveness in order to teach them things that help them identify falsities both in game and in real life, and opening their eyes to some of the methods that people will use to convey false narratives in real life.
 
+## Process
+currently being written and having images collected
+
+## Workload
+idk if imma smoosh this into process or not but for now imma leave it here
