@@ -8,7 +8,15 @@ Our solution to this issue is a mobile game that has been designed to help teach
 This allows people to train their ability to identify false information through anchoring off their competitiveness in order to teach them things that help them identify falsities both in game and in real life, and opening their eyes to some of the methods that people will use to convey false narratives in real life.
 
 ## Process
-currently being written and having images collected
+Our process was separated into four main stages categorised by what each deadline required of us as we progressed through our ideation process. The first was the initial ideation for the Design Proposal; during this stage we ended up choosing our domain of fake news and the human aspect of why people believe it and why it is spread. It took us a while to come to a final decision on what problem space we wanted to focus on so most of this section was spent on brainstorming and developing the proposal materials.
+ 
+The second stage was our preparation for the first standup presentation and at this point our design process was predominantly focused around gathering the information on which to build our ideas from. This stage involved a lot of information gathering via interviews and a probe, and a lot of summarisation in order to use the information gathered effectively.
+We came up with two different prototypes in this stage, one for Fabricate and one for an eye-tracking validity checker, however only Fabricate got further developed into a paper prototype. This is also the point in which the wiki started to be utilised in order to record our progress.
+ 
+The third stage was the preparation for the second standup and this was the stage where we finally had something concrete to iterate on so we kept refining the design and performing user research. A figma model was made for the group to have people perform talk aloud interviews and we started to figure out what rules for the game we wanted to stick with as we had so many different ideas for how the game would play out. Towards the end of this stage, the information previously gathered was combined into a coded prototype with limited functionality.
+
+**NOT FINISHED STILL NEEDS STAGE FOUR AND LIMITATIONS**
+
 
 ## Workload
 idk if imma smoosh this into process or not but for now imma leave it here
