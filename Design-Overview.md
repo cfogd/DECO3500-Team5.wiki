@@ -30,21 +30,21 @@ First phase:
 * Talia: Brainstorming, research, PowerPoint content
 * Catherine: Brainstorming, research, PowerPoint content
 * Matt:  Brainstorming, research, PowerPoint content
-* Emily:  Brainstorming, research, PowerPoint finalisation
-* Zi:  Brainstorming, research, PowerPoint finalisation
+* Emily:  Brainstorming, research, PowerPoint content & finalisation
+* Zi:  Brainstorming, research, PowerPoint content & finalisation
  
 Second phase:
 * Talia: Interviews, initial game design + low fidelity prototype
 * Catherine: Interviews, probe
-* Matt: Interviews, submitted our work to the wiki
-* Emily: Interviews, interview summarisation
+* Matt: Interviews, probe, submitted our work to the wiki
+* Emily: Interviews, in-depth interview analysis
 * Zi: Interviews
  
 Third phase:
 * Talia: Think alouds
 * Catherine: Probe 2, think alouds
 * Matt: Coding the prototype, think alouds
-* Emily: High fidelity prototype, think alouds
+* Emily: High fidelity prototype, think alouds, existing solutions
 * Zi: Coding the prototype, think alouds
  
 Fourth phase:
