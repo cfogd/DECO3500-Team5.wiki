@@ -27,31 +27,31 @@ There were some limitations in our final product due to time constraints and a c
 
 ## Workload
 First phase:
-•	Talia: Brainstorming, research, PowerPoint content
-•	Catherine: Brainstorming, research, PowerPoint content
-•	Matt:  Brainstorming, research, PowerPoint content
-•	Emily:  Brainstorming, research, PowerPoint finalisation
-•	Zi:  Brainstorming, research, PowerPoint finalisation
+* Talia: Brainstorming, research, PowerPoint content
+* Catherine: Brainstorming, research, PowerPoint content
+* Matt:  Brainstorming, research, PowerPoint content
+* Emily:  Brainstorming, research, PowerPoint finalisation
+* Zi:  Brainstorming, research, PowerPoint finalisation
  
 Second phase:
-•	Talia: Interviews, initial game design + low fidelity prototype
-•	Catherine: Interviews, probe
-•	Matt: Interviews, submitted our work to the wiki
-•	Emily: Interviews, interview summarisation
-•	Zi: Interviews
+* Talia: Interviews, initial game design + low fidelity prototype
+* Catherine: Interviews, probe
+* Matt: Interviews, submitted our work to the wiki
+* Emily: Interviews, interview summarisation
+* Zi: Interviews
  
 Third phase:
-•	Talia: Think alouds
-•	Catherine: Probe 2, think alouds
-•	Matt: Coding the prototype, think alouds
-•	Emily: High fidelity prototype, think alouds
-•	Zi: Coding the prototype, think alouds
+* Talia: Think alouds
+* Catherine: Probe 2, think alouds
+* Matt: Coding the prototype, think alouds
+* Emily: High fidelity prototype, think alouds
+* Zi: Coding the prototype, think alouds
  
 Fourth phase:
-•	Talia: Wiki overview
-•	Catherine: Posters, booth design, booth activity
-•	Matt: Coding the prototype, tradeshow talker
-•	Emily: Posters, booth activity
-•	Zi: Coding the prototype
-•	All: Tradeshow presenter, final wiki content
+* Talia: Wiki overview
+* Catherine: Posters, booth design, booth activity
+* Matt: Coding the prototype, tradeshow talker
+* Emily: Posters, booth activity
+* Zi: Coding the prototype
+* All: Tradeshow presenter, final wiki content
 
