@@ -19,7 +19,10 @@ We came up with two different prototypes in this stage, one for Fabricate and on
  
 The third stage was the preparation for the second standup and this was the stage where we finally had something concrete to iterate on so we kept refining the design and performing user research. A Figma model was made for the group to have people perform talk aloud interviews and we started to figure out what rules for the game we wanted to stick with as we had so many different ideas for how the game would play out. Towards the end of this stage, the information previously gathered was combined into a coded prototype with limited functionality.
 
-**NOT FINISHED STILL NEEDS STAGE FOUR AND LIMITATIONS**
+The fourth and final stage was the preparation for the tradeshow and mostly consisted of finishing up the prototype so it could semi-accurately portray how the game would work and also making the materials for the tradeshow and the final submission. This is the stage where the majority of the functionality was implemented into the prototype and where the poster, booth design, and final wiki documentation was implemented. During the tradeshow we also got some user feedback while walking people through our ideas and while there is no further iteration on our actual prototype, they will be noted in the wiki.
+ 
+There were some limitations in our final product due to time constraints and a communal lack of familiarity with mobile programming such as how we made our prototype in html and how it was only available for one device, however, we made sure to edit our prototype in order to work around these issues so that we successfully communicated our idea to our audience.
+
 
 
 ## Workload
