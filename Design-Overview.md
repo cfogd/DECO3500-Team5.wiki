@@ -50,7 +50,7 @@ Third phase:
 Fourth phase:
 * Talia: Wiki overview
 * Catherine: Posters, booth design, booth activity
-* Matt: Coding the prototype, tradeshow talker
+* Matt: Coding the prototype
 * Emily: Posters, booth activity
 * Zi: Coding the prototype
 * All: Tradeshow presenter, final wiki content
