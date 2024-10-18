@@ -1,5 +1,9 @@
 # Design Overview
 
+## Conference Poster & Promotional Material
+![A2 Exhibit Poster](https://github.com/cfogd/DECO3500-Team5/blob/15d925631df853bd19b3044697fcf5aac780ab84/wiki-images/fabricate_poster.png)
+![A2 Exhibit Promotional Material](https://github.com/cfogd/DECO3500-Team5/blob/231e5db2d077f77b020cd9c818bff63b5da335f8/wiki-images/fabricate_social_and_mobile_exhibit.png)
+
 ## Summary
 The problem our team has worked to address with our prototype is the lack of media literacy in this time of mass online content. We identified that there is an ongoing issue of media outlets and social media creators releasing manipulative or downright incorrect information and having it be taken as truth by large swaths of people; and that the generations that are consuming the most of this content also have false ideas of the extent of their ability to notice lies in the content they consume.
 
@@ -13,7 +17,7 @@ Our process was separated into four main stages categorised by what each deadlin
 The second stage was our preparation for the first standup presentation and at this point our design process was predominantly focused around gathering the information on which to build our ideas from. This stage involved a lot of information gathering via interviews and a probe, and a lot of summarisation in order to use the information gathered effectively.
 We came up with two different prototypes in this stage, one for Fabricate and one for an eye-tracking validity checker, however only Fabricate got further developed into a paper prototype. This is also the point in which the wiki started to be utilised in order to record our progress.
  
-The third stage was the preparation for the second standup and this was the stage where we finally had something concrete to iterate on so we kept refining the design and performing user research. A figma model was made for the group to have people perform talk aloud interviews and we started to figure out what rules for the game we wanted to stick with as we had so many different ideas for how the game would play out. Towards the end of this stage, the information previously gathered was combined into a coded prototype with limited functionality.
+The third stage was the preparation for the second standup and this was the stage where we finally had something concrete to iterate on so we kept refining the design and performing user research. A Figma model was made for the group to have people perform talk aloud interviews and we started to figure out what rules for the game we wanted to stick with as we had so many different ideas for how the game would play out. Towards the end of this stage, the information previously gathered was combined into a coded prototype with limited functionality.
 
 **NOT FINISHED STILL NEEDS STAGE FOUR AND LIMITATIONS**
 
