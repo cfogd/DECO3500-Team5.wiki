@@ -117,5 +117,5 @@ Based on our concept, we began creating an initial paper prototype to form the b
 ![Fabricate paper prototype 2](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.2.jpg)
 
 # Figma Prototype
-A link to the Figma prototype can be found [here](https://www.figma.com/design/s3oy3hBtioP23VLVITMC6F/Fabricate?node-id=0-1&t=skMvBeADxMc8JOOU-1).
+A link to the Figma prototype can be found [here](https://www.figma.com/design/s3oy3hBtioP23VLVITMC6F/Fabricate?node-id=0-1&t=skMvBeADxMc8JOOU-1). The Figma prototype was made to plan out the high-fidelity look of the prototype to plan before coding. [Think-aloud tests](https://docs.google.com/document/d/1UXj-E_JmY81m2gBcPZwsRY8ZiyFlZWIbOQmell7SBCU/edit?usp=sharing) were also conducted using this prototype to get users thoughts on the navigation, aesthetic and premise of the game.
 ![Figma Prototype](https://github.com/cfogd/DECO3500-Team5/blob/5592b2da2a815e4d3e20d756bcf87c9f6e8d1ebf/wiki-images/figma.png)
