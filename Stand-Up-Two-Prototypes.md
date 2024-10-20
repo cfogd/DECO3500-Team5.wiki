@@ -110,10 +110,12 @@ We also identified key findings from user and academic research, and how our con
 
 # Initial Prototype
 
-Based on our concept, we began creating an initial paper prototype to form the basis for functionality and design. This prototype aimed to be higher fidelity and more explicit than the prototype from our previous milestone. We wanted it to better represent the completed application based on our refined concept.
+Based on our concept, we began creating an initial paper prototype to form the basis for functionality and design. This prototype aimed to be higher fidelity and more explicit than the prototype from our previous milestone. We wanted it to better represent the completed application based on our refined concept. The paper prototype was aimed to plan navigation and brainstorm the layout of the app prior to making a high fidelity version.
 
 ![Fabricate paper prototype 1](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.1.jpg)
 
 ![Fabricate paper prototype 2](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.2.jpg)
 
-
+# Figma Prototype
+A link to the Figma prototype can be found [here](https://www.figma.com/design/s3oy3hBtioP23VLVITMC6F/Fabricate?node-id=0-1&t=skMvBeADxMc8JOOU-1).
+![Figma Prototype](https://github.com/cfogd/DECO3500-Team5/blob/5592b2da2a815e4d3e20d756bcf87c9f6e8d1ebf/wiki-images/figma.png)
