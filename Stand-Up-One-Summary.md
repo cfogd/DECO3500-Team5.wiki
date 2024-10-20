@@ -68,7 +68,7 @@ Based on these requirements, we ideated two potential design ideas to educate us
 ## Paper Prototype
 We created a paper prototype based on the second design idea. Its current internal working name is _Fabricate_.
 
-![Fabricate Paper Prototype](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/20240916_134747.jpg)
+![Fabricate Paper Prototype](https://github.com/cfogd/DECO3500-Team5/blob/26baf8536aa8d527fa3ea2cf6fbd15b6226f6c0d/wiki-images/paper_prototype.jpg)
 
 ## Storyboards
 The following images are storyboards on potential ways users could interact with the systems we had brainstormed. This also allowed us to imagine the scenarios the users could use our ideas in, and who would be interested in playing them.
