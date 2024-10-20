@@ -4,6 +4,13 @@
 ![A2 Exhibit Poster](https://github.com/cfogd/DECO3500-Team5/blob/15d925631df853bd19b3044697fcf5aac780ab84/wiki-images/fabricate_poster.png)
 ![A2 Exhibit Promotional Material](https://github.com/cfogd/DECO3500-Team5/blob/231e5db2d077f77b020cd9c818bff63b5da335f8/wiki-images/fabricate_social_and_mobile_exhibit.png)
 
+## Prototype
+1. Clone this repository (https://github.com/cfogd/DECO3500-Team5)
+2. Open in a code editor
+3. Open index.html in a browser
+4. Have fun with a friend! (The prototype is 2 player)
+
+
 ## Summary
 The problem our team has worked to address with our prototype is the lack of media literacy in this time of mass online content (Vosoughi, Roy and Aral, 2018). Through academic and user research, we found that people often struggle to detect misinformation and many do not want to do additional research to verify articles. We also found that people are more likely to share misinformation when it aligns with their personal values to gain favour in online groups (Seering et al., 2018). This misinformation spreads easily through social media, influencing real world decisions and potentially creating dangers and emotional turmoil (Imamura, 2017). Interestingly, we found that people also enjoy sharing misinformation for entertainment when they recognise it as false. 
 
