@@ -42,7 +42,8 @@ Based on our concept and its requirements and form, our prototypes needed to rep
 
 # Existing Solutions
 
-1. [Bad News Game](https://www.getbadnews.com/en)
+## 1. [Bad News Game](https://www.getbadnews.com/en)
+
 ![Bad News 1](https://github.com/cfogd/DECO3500-Team5/blob/421a27ff8b6fb892038aebcc8221db2279cdda86/wiki-images/existing-solutions/badnews_1.png)
 ![Bad News 2](https://github.com/cfogd/DECO3500-Team5/blob/421a27ff8b6fb892038aebcc8221db2279cdda86/wiki-images/existing-solutions/badnews_2.png)
 ![Bad News 3](https://github.com/cfogd/DECO3500-Team5/blob/421a27ff8b6fb892038aebcc8221db2279cdda86/wiki-images/existing-solutions/badnews_3.png)
@@ -61,7 +62,11 @@ The bad news game is a tycoon that puts you in the role as a fake news creator, 
 * Could be argued that the game helps people to spread fake news, however I think this is fine as it is already public knowledge and is used in a context to educate people
 * Can only be played once
 
-2. Libertas Veritas 
+## 2. [Libertas Veritas](https://apps.deakin.edu.au/library/dlm/twine/MisinformationGame.html)
+
+![Libertas Veritas 1](https://github.com/cfogd/DECO3500-Team5/blob/00c52298258e6a7a1cc555b22da4dcdbde622ae2/wiki-images/existing-solutions/libertas_veritas_1.png)
+![Libertas Veritas 2](https://github.com/cfogd/DECO3500-Team5/blob/00c52298258e6a7a1cc555b22da4dcdbde622ae2/wiki-images/existing-solutions/libertas_veritas_2.png)
+
 Libertas Veritas is an interactive narrative game, designed to get you thinking about misinformation and propaganda. Users are presented with many choices, the goal is not to win but to discover the different possible endings.
 
 **Pros**
@@ -72,8 +77,19 @@ Libertas Veritas is an interactive narrative game, designed to get you thinking 
 * Single player, no social aspects
 * Very fictional which can be good since it is a game, however it is hard to relate to or easily learn from it 
 
-3. Fakey 
-Fakey is a game that tries to teach media literacy and study how people interact with misinformation. It gives them a simulated news feed with articles, some coming from legitimate news sources and some from sites that post false or misleading reports. In the game, users need to inspect each article in the feed, look at the image, headlines, and description to decide whether it's credible. If they think it's credible they can share or like it, and if they dont trust it they can fact-check it. 
+## 3. [Fakey](https://fakey.osome.iu.edu/gamescreen) 
+
+![Fakey](https://github.com/cfogd/DECO3500-Team5/blob/ddd4e3013f63b069b0ba80ab3b56c02a66eaca66/wiki-images/existing-solutions/fakey.png)
+
+Fakey is a game that tries to teach media literacy and study how people interact with misinformation. It gives them a simulated news feed with articles, some coming from legitimate news sources and some from sites that post false or misleading reports. In the game, users need to inspect each article in the feed, look at the image, headlines, and description to decide whether it's credible. If they think it's credible they can share or like it, and if they don't trust it they can fact-check it. 
+
+**Pros**
+* Users have to be critical of articles taken from the real world
+
+**Cons**
+* Single player game
+* Navigation, scoring and instructions are confusing
+* Large cognitive load 
 
 # User Needs
 We also identified key findings from user and academic research, and how our concept will address them:
