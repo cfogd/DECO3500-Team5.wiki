@@ -3,6 +3,8 @@
 ## Conference Poster & Promotional Material
 ![A2 Exhibit Poster](https://github.com/cfogd/DECO3500-Team5/blob/15d925631df853bd19b3044697fcf5aac780ab84/wiki-images/fabricate_poster.png)
 ![A2 Exhibit Promotional Material](https://github.com/cfogd/DECO3500-Team5/blob/231e5db2d077f77b020cd9c818bff63b5da335f8/wiki-images/fabricate_social_and_mobile_exhibit.png)
+![A2 Exhibit Setup](https://github.com/cfogd/DECO3500-Team5/blob/25526fd06764dcf478fefac860fbe815471549a1/wiki-images/Exhibit%20Setup.jpg)
+![A2 Exhibit Activity](https://github.com/cfogd/DECO3500-Team5/blob/25526fd06764dcf478fefac860fbe815471549a1/wiki-images/Exhibit%20Activity.jpg)
 
 ## Prototype
 1. Clone this repository (https://github.com/cfogd/DECO3500-Team5)
