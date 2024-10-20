@@ -42,7 +42,11 @@ Based on our concept and its requirements and form, our prototypes needed to rep
 
 # Existing Solutions
 
-1. Bad News
+1. [Bad News Game](https://www.getbadnews.com/en)
+![Bad News 1](https://github.com/cfogd/DECO3500-Team5/blob/421a27ff8b6fb892038aebcc8221db2279cdda86/wiki-images/existing-solutions/badnews_1.png)
+![Bad News 2](https://github.com/cfogd/DECO3500-Team5/blob/421a27ff8b6fb892038aebcc8221db2279cdda86/wiki-images/existing-solutions/badnews_2.png)
+![Bad News 3](https://github.com/cfogd/DECO3500-Team5/blob/421a27ff8b6fb892038aebcc8221db2279cdda86/wiki-images/existing-solutions/badnews_3.png)
+
 The bad news game is a tycoon that puts you in the role as a fake news creator, you try to gain followers and credibility by posting fake news and learning 6 misinformation tactics used in real life (e.g. impersonation, fearmongering)
 
 **Pros**
