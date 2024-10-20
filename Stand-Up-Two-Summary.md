@@ -64,7 +64,12 @@ The main findings from this testing were:
 * Some tweaks could be made to how the prototype looks (e.g. too much whitespace on some pages, colours and spacing could be different)
 * Enjoyed how the results showed both the best and worst people
 
+## Functional Prototype
+After think aloud testing, we began work on the functional prototype using javascript, html and css. Coding for the games logic was mainly completed, however we still need to figure out how to allow multiple people to play the game from multiple devices, rather than simulate the additional players with one real player. An image of the prototype can be seen below.
+![Functional Prototype 1](https://github.com/cfogd/DECO3500-Team5/blob/18cf91bec11dbe1cdf655663417690683fa609df/wiki-images/functional%20prototype%20version%201.png)
+
 # Aims for Next Milestone
+* User testing on the functional prototype
 * Finalise our coding for our functional prototype
 * Create our promotional material and A2 poster for the exhibit
 * Continue work on the wiki
