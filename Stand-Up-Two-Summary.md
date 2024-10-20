@@ -65,7 +65,9 @@ The main findings from this testing were:
 * Enjoyed how the results showed both the best and worst people
 
 # Aims for Next Milestone
-* 
+* Finalise our coding for our functional prototype
+* Create our promotional material and A2 poster for the exhibit
+* Continue work on the wiki
 
 
 
