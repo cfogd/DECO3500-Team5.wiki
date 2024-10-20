@@ -36,7 +36,7 @@ Overall, our concept needs to:
 4. Have an accessible form that is simple to use but achieves our functionality and design goals.
 
 # Prototypes
-We created a variety of prototypes based on the Fabricate concept. 
+We created [a variety of prototypes](https://github.com/cfogd/DECO3500-Team5/wiki/Stand-Up-Two-Prototypes) based on the Fabricate concept. 
 
 # User Testing
 
