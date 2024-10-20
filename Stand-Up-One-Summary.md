@@ -8,7 +8,7 @@ At the current stage in the team's iterative design process, we have identified 
 
 # User Research
 
-We conducted [user testing](https://github.com/cfogd/DECO3500-Team5/wiki/Stand%E2%80%90up-One-%E2%80%90--User-Testing) in the form of interviews and probes with our target users to get a better idea of the domain and their views and opinions on fake news. For this round of user testing, we were not concerned with specific designs or prototypes; as a team, we decided we needed to get a better idea of fake news itself first. Overall, based on the responses of users, we found that:
+We conducted [user testing](https://github.com/cfogd/DECO3500-Team5/wiki/Stand-Up-One-User-Testing) in the form of interviews and probes with our target users to get a better idea of the domain and their views and opinions on fake news. For this round of user testing, we were not concerned with specific designs or prototypes; as a team, we decided we needed to get a better idea of fake news itself first. Overall, based on the responses of users, we found that:
 
 * Fake news can be dangerous and lead to discourse between communities
 * When ​people's ​values align with a fake news article, ​they are more likely to share it ​and/or ​believe it
