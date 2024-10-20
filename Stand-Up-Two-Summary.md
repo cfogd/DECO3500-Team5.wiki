@@ -70,6 +70,7 @@ After think aloud testing, we began work on the functional prototype using javas
 
 # Aims for Next Milestone
 * User testing on the functional prototype
+* Make articles in the game location specific
 * Finalise our coding for our functional prototype
 * Create our promotional material and A2 poster for the exhibit
 * Continue work on the wiki
