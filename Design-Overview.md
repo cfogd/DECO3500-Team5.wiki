@@ -55,3 +55,11 @@ Fourth phase:
 * Zi: Coding the prototype
 * All: Tradeshow presenter, final wiki content
 
+## Reference List
+Imamura, T. (2017). 19 Real Events Caused by Fake News in the US | Marubeni Corporation. [online] www.marubeni.com. Available at: https://www.marubeni.com/en/research/potomac/backnumber/19.html.
+
+Seering, J., Ng, F., Yao, Z. and Kaufman, G. (2018). Applications of Social Identity Theory to Research and Design in Computer-Supported Cooperative Work. Proceedings of the ACM on Human-Computer Interaction, [online] 2(CSCW), pp.1–34. doi:https://doi.org/10.1145/3274771.
+
+Vosoughi, S., Roy, D. and Aral, S. (2018). The spread of true and false news online. Science, [online] 359(6380), pp.1146–1151. doi:https://doi.org/10.1126/science.aap9559.
+
+
