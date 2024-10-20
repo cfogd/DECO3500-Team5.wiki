@@ -1,4 +1,4 @@
-The google document used for interview transcripts can be found [here](https://docs.google.com/document/d/1otKE2IL7OgOP02DEiCbCA_TNULlkFWBdVhf8oBd8iek/edit?usp=sharing). And the google document used for probes can be found [here](https://docs.google.com/document/d/1laPpdXHKSCcnEpBeWOgGuzhGkzN-TCwKL7mTih4MW8M/edit?usp=sharing)
+The transcripts for interviews can be found [here](https://docs.google.com/document/d/1otKE2IL7OgOP02DEiCbCA_TNULlkFWBdVhf8oBd8iek/edit?usp=sharing). And the google document used for probes can be found [here](https://docs.google.com/document/d/1laPpdXHKSCcnEpBeWOgGuzhGkzN-TCwKL7mTih4MW8M/edit?usp=sharing). Our planning for our user research can also be found [here](https://docs.google.com/document/d/1QqhB9mLJgtsdM4ongmaGDSmMXSlVRu-E1rImXeV6whI/edit?usp=sharing)
 
 The findings from these interviews was then analysed in a [miro board](https://miro.com/welcomeonboard/anlWSXExSTIwVnJKMXJiSGVmRUpxUmJiMDZFMEFoaXA3RDVxUDhNSVJBUG41YlgyWkVYMWd6M1c2bTB5QzlpNnwzNDU4NzY0NTI0NjE2NzQ2OTA3fDI=?share_link_id=515778956282). First, the answers to each individual question were analysed and themes were identified as seen below.
 
