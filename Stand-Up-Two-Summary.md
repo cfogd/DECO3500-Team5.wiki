@@ -56,7 +56,9 @@ In summary, based on the results of this user test, we found that:
 * Users should be able to edit all text to make sure the text does not seem generated. Between the title and article summary there needs to be cohesion.
 
 ## Prototype Testing
-We also conducted [think aloud user testing](https://docs.google.com/document/d/1UXj-E_JmY81m2gBcPZwsRY8ZiyFlZWIbOQmell7SBCU/edit?usp=sharing) with the aforementioned prototype on Figma. This involved asking users to go through each page of the prototype while voicing any thoughts, opinions and concerns along the way. The main findings from this testing were:
+We also conducted [think aloud user testing](https://docs.google.com/document/d/1UXj-E_JmY81m2gBcPZwsRY8ZiyFlZWIbOQmell7SBCU/edit?usp=sharing) with the aforementioned prototype on Figma. This involved asking users to go through each page of the prototype while voicing any thoughts, opinions and concerns along the way. 
+![Figma Prototype](https://github.com/cfogd/DECO3500-Team5/blob/5592b2da2a815e4d3e20d756bcf87c9f6e8d1ebf/wiki-images/figma.png)
+The main findings from this testing were:
 * Users enjoyed the game concept, wanted to try it with friends
 * It was easy to navigate through each page
 * Some tweaks could be made to how the prototype looks (e.g. too much whitespace on some pages, colours and spacing could be different)
