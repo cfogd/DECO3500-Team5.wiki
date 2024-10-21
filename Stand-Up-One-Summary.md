@@ -73,15 +73,16 @@ We created a paper prototype based on the second design idea. Its current intern
 ## Storyboards
 The following images are storyboards on potential ways users could interact with the systems we had brainstormed. This also allowed us to imagine the scenarios the users could use our ideas in, and who would be interested in playing them.
 
-![IMG_6260](https://github.com/user-attachments/assets/60e98f94-4661-4ac7-8e27-f749c6cf7dc6)
+<img width="781" alt="image" src="https://github.com/user-attachments/assets/5274cbf7-5840-4469-969e-c3e5abeaf798">
 Figure 1. Storyboard for 'Edit Game Idea'. 
 Users can edit images they have photographed (for example articles, advertisements, social media posts) and change the words or aspects of the image to share with others.
 
-![IMG_6259](https://github.com/user-attachments/assets/a463ef5b-e491-4e54-8fb1-ca790f05a8e4)
+<img width="847" alt="image" src="https://github.com/user-attachments/assets/6ae27a5a-3f37-4a5f-b85b-23f0822e3764">
 Figure 2. Storyboard of the 'Sorting Game Idea'. 
 Users compete against each other to sort news into 'false' or 'true' categories. The winner is the player that has achieved the highest number of correct answers.
 
-![IMG_6262](https://github.com/user-attachments/assets/8f1364a1-d01a-4ae2-a021-97b07877d0e9)
+
+<img width="820" alt="image" src="https://github.com/user-attachments/assets/91000261-0894-428a-b4fb-27cb668ce92a">
 Figure 3. Storyboard for 'Fabricate Game Idea'. 
 The idea presented in figure 3 is a combination of the ideas from figure 1 and figure 2. Users are tasked with creating fake news, and their article along with the other edited articles from the other players are uploaded into the system. Players then have to sort through each other true and false images, categorising them as such. The player who wins is the player who correctly categorises the most articles.
 
