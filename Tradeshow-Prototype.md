@@ -71,37 +71,37 @@ However, simulated aspects of the prototype include:
 ## Code Overview
 _Fabricate_ was coded with HTML, CSS and JavaScript. The news articles were added manually in an array with a boolean variable indicating whether it is real or fake; e.g. the 'paracetamol' article:
 
-`
-title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", 
-blurb: "Carcinogenic chemicals have been found in paracetamol in a Sydney pharmacy, which can catalyse deadly cancer cells.", 
-image: '/Fabricate/assets/pills.jpg',
-real: false
-`
+`{`
+`title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", `
+`blurb: "Carcinogenic chemicals have been found in paracetamol in a Sydney pharmacy, which can catalyse deadly cancer cells.", `
+`image: '/Fabricate/assets/pills.jpg',`
+`real: false`
+`},`
 
 The consistent variables throughout the game, such as inputted nicknames, colours and edited article content, were implemented using JavaScript's `localStorage` variable type, which can be accessed from any JS file.
 
 The timer feature works with the function `startTimer()`, that processes every second with a timeout, and progresses the progress bar:
 
-`
-// Function to start the timer
-function startTimer() {
-    countdownInterval = setInterval(() => {
-        if (timeRemaining > 0) {
-            timeRemaining--;
-            timerElement.textContent = timeRemaining;
 
-            // Update progress bar
-            const progressWidth = (timeRemaining / 180) * 100;
-            progressElement.style.width = progressWidth + '%';
-        } else {
-            clearInterval(countdownInterval);
-            alert('Time is up! An article will be automatically selected for you.');
-            // Handle the case where the time runs out (auto-select or redirect)
-            autoSelectArticle();
-        }
-    }, 1000);
-}
-`
+`// Function to start the timer`
+`function startTimer() {`
+    `countdownInterval = setInterval(() => {`
+        `if (timeRemaining > 0) {`
+            `timeRemaining--;`
+            `timerElement.textContent = timeRemaining;`
+
+            `// Update progress bar`
+            `const progressWidth = (timeRemaining / 180) * 100;`
+            `progressElement.style.width = progressWidth + '%';`
+        `} else {`
+            `clearInterval(countdownInterval);`
+            `alert('Time is up! An article will be automatically selected for you.');`
+            `// Handle the case where the time runs out (auto-select or redirect)`
+            `autoSelectArticle();`
+        `}`
+    `}, 1000);`
+`}`
+
 
 ## Future Features
 If another iteration of _Fabricate_ were to be created, key features to add would include:
