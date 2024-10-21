@@ -10,13 +10,16 @@ Figure 1 - Prototype homepage
 
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" width="500">
 
+
 Figure 2 - Choose article page
 
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png" width="500">
 
+
 Figure 3 - Flag articles page
 
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png" width="500">
+
 
 Figure 4 - Results page
 
@@ -28,9 +31,11 @@ Figure 5 - Tradeshow Stall
 
 ![Stall](https://github.com/user-attachments/assets/b869c336-0301-433a-a88b-0932bf5727a0)
 
+
 Figure 6 - Users interacting with stall
 
 ![Stall Interaction](https://github.com/user-attachments/assets/07b79d75-e870-496d-bfac-d8ed24eba80d)
+
 
 Figure 7 - Stall contents: poster, interactive game, paper activity, and rules.
 
