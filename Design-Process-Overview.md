@@ -80,11 +80,7 @@ Figure 13. Coded Prototype - image of our coded prototype
 
 
 The fourth and final stage was the preparation for the tradeshow and mostly consisted of finishing up the prototype so it could portray how the game would work and also making the materials for the tradeshow and the final submission. In this stage, the majority of the functionality was implemented into the prototype and the poster, booth design, and final wiki documentation was implemented. Before and during the tradeshow we collected user feedback on the final prototype. We found that players enjoyed the game and it was straightforward, however some users found it difficult to come up with fake news topics to write and some found disadvantage when looking at unfamiliar article topics. With future work, improvements will be made to provide users with prompts for ways to alter news, and articles will be more contextualised to users interests and knowledge. 
-
-![Poster](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_poster.png?raw=true)
-
-Figure 14. Poster - image of our A3 poster
-
+(To see images of our final exhibit see Figure 1 - 4 at the top of the page.)
 
 ![Final Coded Prototype Flag Article](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png?raw=true)
 
