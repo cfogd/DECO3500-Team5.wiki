@@ -84,11 +84,11 @@ The fourth and final stage was the preparation for the tradeshow and mostly cons
 
 ![Final Coded Prototype Flag Article](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png?raw=true)
 
-Figure 15. Final Coded Prototype Flag Article - image of our final prototype on the 'flag article' page
+Figure 14. Final Coded Prototype Flag Article - image of our final prototype on the 'flag article' page
 
 ![Final Coded Prototype Article Choice](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png?raw=true)
 
-Figure 16. Final Coded Prototype Article Choice - image of our final prototype on the 'choose article' page
+Figure 15. Final Coded Prototype Article Choice - image of our final prototype on the 'choose article' page
 
 There were some limitations in our final product due to time constraints and a lack of familiarity with mobile programming. We made a web prototype of a mobile game and were unable to integrate multiplayer over multiple devices, however we made sure to integrate a two player simulated game to successfully communicate the idea and properly test it with the given time.
 
