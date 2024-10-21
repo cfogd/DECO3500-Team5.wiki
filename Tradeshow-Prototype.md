@@ -68,15 +68,12 @@ However, simulated aspects of the prototype include:
 - Results page awards are randomly assigned
 
 ## Code Overview
-_Fabricate_ was coded with HTML, CSS and JavaScript. The news articles were added manually in an array , e.g. the 'paracetamol' article:
+_Fabricate_ was coded with HTML, CSS and JavaScript. The news articles were added manually in an array with a boolean variable indicating whether it is real or fake; e.g. the 'paracetamol' article:
 
 `{ 
             title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", 
-
             blurb: "Carcinogenic chemicals have been found in paracetamol in a Sydney pharmacy, which can catalyse deadly cancer cells.", 
-
             image: '/Fabricate/assets/pills.jpg',
-
             real: false
 },`
 
