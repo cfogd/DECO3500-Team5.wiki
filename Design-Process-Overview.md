@@ -34,6 +34,7 @@ Our process was separated into four main stages categorised by what each deadlin
 Figure 5. Design Proposal Slides - two main slides taken from our proposal powerpoint
 
 ![Design Proposal Brainstorming](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Brainstorm.png?raw=true)
+
 Figure 6. Brainstorming Activity - image of the whiteboard during the brainstorming stage
 
 The second stage was our preparation for the first standup presentation and at this point our design process was predominantly focused around gathering the information on which to build our ideas from. This stage involved a lot of information gathering via interviews and a probe, and a lot of summarisation in order to use the information gathered effectively.
