@@ -28,7 +28,7 @@ Our solution, Fabricate, is a mobile party game for 2 to 6 players. Each player 
 Our solution promotes learning through exposure and action, encouraging critical thinking and raising awareness of how easily news can be manipulated and shared. By making this process collaborative, fun, and competitive, we aim to engage users and improve their detection skills.
 
 ## Process
-Our process was separated into four main stages categorised by what each deadline required of us as we progressed through our ideation process. The first was the initial ideation for the Design Proposal; during this stage we ended up choosing our domain of fake news and the human aspect of why people believe it and why it is spread. It took us a while to come to a final decision on what problem space we wanted to focus on so most of this section was spent on brainstorming and developing the proposal materials.
+Our process was separated into four main stages categorised by what each deadline required of us as we progressed through our ideation process. The first was the initial ideation for the Design Proposal; during this stage we chose our domain of fake news and the human aspect of why people believe it and why it is spread. We did this by conducting academic research on fake news and social identity theory.
 
 ![Design Proposal Slides](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Proposal%20slides.png?raw=true)
 Figure 5. Design Proposal Slides - two main slides taken from our proposal powerpoint
@@ -37,18 +37,21 @@ Figure 5. Design Proposal Slides - two main slides taken from our proposal power
 
 Figure 6. Brainstorming Activity - image of the whiteboard during the brainstorming stage
 
-The second stage was our preparation for the first standup presentation and at this point our design process was predominantly focused around gathering the information on which to build our ideas from. This stage involved a lot of information gathering via interviews and a probe, and a lot of summarisation in order to use the information gathered effectively.
-We came up with two different prototypes in this stage, one for Fabricate and one for an eye-tracking validity checker, however only Fabricate got further developed into a paper prototype. This is also the point in which the wiki started to be utilised in order to record our progress.
+The second stage was our preparation for the first standup presentation. At this point our design process was focused on gathering qualitative user data on our problem space. We conducted interviews and a probe to analyse. From this research, we learnt that our target audience had low media literacy in identifying fake news, but they also enjoyed sharing fake news that they knew was fake as entertainment.
+We came up with two different prototypes in this stage, one for Fabricate and one for an eye-tracking validity checker, however only Fabricate got further developed into a paper prototype due to the eye-tracking prototype not being social or mobile enough. We also thought that Fabricate was more viable as it aimed to teach people to be critical rather than just give them information.
 
 ![User Research Planning](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/User%20research%20planning.png?raw=true)
 Figure 7. User Research Planning - image of the whiteboard during the user research stage
  
-The third stage was the preparation for the second standup and this was the stage where we finally had something concrete to iterate on so we kept refining the design and performing user research. A Figma model was made for the group to have people perform talk aloud interviews and we started to figure out what rules for the game we wanted to stick with as we had so many different ideas for how the game would play out. Towards the end of this stage, the information previously gathered was combined into a coded prototype with limited functionality.
+The third stage was the preparation for the second standup, at this stage we had stuck to the idea of Fabricate, so we began iterating and refining the design utilising user testing. 
+We created a paper wireframe of the app to test layout of features and visualise playability. We then did a paper sorting game where users sorted real articles from fake to see how users looked at news articles, the time it took them to analyse them and more for us to consider in our game design.
+A Figma model was made with limited elements of user interaction. This allowed us to gain feedback through think aloud testing on what features were essential for functionality, how easy it was to navigate, and whether users enjoyed the game concept. From this testing we found that users enjoyed the concept and wished to play it with friends, the navigation was easy, but some tweaks could be made to the design, particularly on the aesthetics of the pages.
 
-The fourth and final stage was the preparation for the tradeshow and mostly consisted of finishing up the prototype so it could semi-accurately portray how the game would work and also making the materials for the tradeshow and the final submission. This is the stage where the majority of the functionality was implemented into the prototype and where the poster, booth design, and final wiki documentation was implemented. During the tradeshow we also got some user feedback while walking people through our ideas and while there is no further iteration on our actual prototype, they will be noted in the wiki.
- 
-There were some limitations in our final product due to time constraints and a communal lack of familiarity with mobile programming such as how we made our prototype in html and how it was only available for one device, however, we made sure to edit our prototype in order to work around these issues so that we successfully communicated our idea to our audience.
+From this testing, we then created a functional prototype using javascript, html and css so that users could conduct testing on the game itself.
 
+The fourth and final stage was the preparation for the tradeshow and mostly consisted of finishing up the prototype so it could portray how the game would work and also making the materials for the tradeshow and the final submission. In this stage, the majority of the functionality was implemented into the prototype and the poster, booth design, and final wiki documentation was implemented. Before and during the tradeshow we collected user feedback on the final prototype. We found that players enjoyed the game and it was straightforward, however some users found it difficult to come up with fake news topics to write and some found disadvantage when looking at unfamiliar article topics. With future work, improvements will be made to provide users with prompts for ways to alter news, and articles will be more contextualised to users interests and knowledge. 
+
+There were some limitations in our final product due to time constraints and a lack of familiarity with mobile programming. We made a web prototype of a mobile game and were unable to integrate multiplayer over multiple devices, however we made sure to integrate a two player simulated game to successfully communicate the idea and properly test it with the given time.
 
 
 ## Workload
