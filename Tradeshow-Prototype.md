@@ -5,8 +5,6 @@ Another new feature integrated into the current iteration of _Fabricate_ is 'Dis
 
 Results of the user testing are available [here](https://github.com/cfogd/DECO3500-Team5/wiki/Tradeshow-User-Testing).
 
-We observed that people were easily able to interact with the system with little prompting from stall runners, and users expressed their enjoyment.
-
 Figure 1 - Prototype homepage
 
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" width="500">
@@ -28,6 +26,8 @@ Figure 4 - Results page
 
 ## Tradeshow Stall
 
+During the tradeshows, we observed that users were easily able to interact with the system with little prompting from the team. Many users also expressed their enjoyment after interacting with the prototype, and that they would play a completed version of _Fabricate_ if it was released.
+
 Figure 5 - Tradeshow stall setup
 
 ![Stall](https://github.com/user-attachments/assets/b869c336-0301-433a-a88b-0932bf5727a0)
@@ -43,7 +43,7 @@ Figure 7 - Stall contents: poster, interactive game, paper activity, and rules.
 ![Stall Contents](https://github.com/user-attachments/assets/6d68c96d-bae0-4bb8-a6fd-dab04bea359c)
 
 # Implementation
-
+Originally, 
 
 ## Fully Implemented Features
 
