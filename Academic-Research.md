@@ -73,6 +73,7 @@ Further online research into the domain, problem space and solution space
 A viable prototype to reduce the impact of fake news on our target audience
 
 # Social Identity Theory Research
+We also did academic research into social identity theory to gain an understanding of why people behave the way they do online, and in turn why they may be more likely to share fake news. The main findings were:
 * Social media facilitates indirect interactions that allow individuals to form communities and build identities based on shared experiences and attitudes, enhancing social identity exploration (Lüders et al., 2022)
 * The reliance on social media can create a negative feedback loop for young users, where their identities are constantly scrutinized, making it difficult for them to disengage and rebuild their social identities (Schmalz et al., 2014)
 * Users often curate their online presence to manage how they are perceived by others, which can lead to disingenuous behavior as they seek validation through likes and shares (Corvite et al., 2022)
