@@ -44,13 +44,21 @@ We came up with two different prototypes in this stage, one for Fabricate and on
 
 Figure 7. User Research Planning - image of the whiteboard during the user research stage
 
+
 ![Interview Planning](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Interview%20aims.png?raw=true)
 
 Figure 8. Interview Planning - google doc containing our plans for what we want to gain from our interviews
 
+
 ![Prototype Brainstorming](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Prototype%20planning.png?raw=true)
 
 Figure 9. Prototype Brainstorming - google doc containing our prototype brainstorming
+
+
+![Prototype Wireframe](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/paper_prototype.jpg?raw=true)
+
+Figure 9. Prototype Wireframe - image of our first prototype design
+
  
 The third stage was the preparation for the second standup, at this stage we had stuck to the idea of Fabricate, so we began iterating and refining the design utilising user testing. 
 We created a paper wireframe of the app to test layout of features and visualise playability. We then did a paper sorting game where users sorted real articles from fake to see how users looked at news articles, the time it took them to analyse them and more for us to consider in our game design.
