@@ -68,17 +68,27 @@ We also looked at possible and existing solutions including:
 * AI models that can be made into an app or browser extension to detect and filter fake news (Ameli et al., 2022)
 * A website where people can manually check news stories and refute inaccuracies and propaganda (Vasu et al., 2018). This was found to be largely successful, however it is a slow form of debunking which could cause issues (Vasu et al., 2018). For example, you need to have a willing userbase to do the research and debunking, and the fact checkers could have biases and incorrectly label an article as true or false (Vasu et al., 2018).
 
+# Social Identity Theory Research
+* Social media facilitates indirect interactions that allow individuals to form communities and build identities based on shared experiences and attitudes, enhancing social identity exploration (Lüders et al., 2022)
+* The reliance on social media can create a negative feedback loop for young users, where their identities are constantly scrutinized, making it difficult for them to disengage and rebuild their social identities (Schmalz et al., 2014)
+* Users often curate their online presence to manage how they are perceived by others, which can lead to disingenuous behavior as they seek validation through likes and shares (Corvite et al., 2022)
 
 # References
 Ameli, L., Shah, M., Farid, F., Bello, A., Fariza Sabrina, & Maurushat, A. (2022). AI and Fake News: A Conceptual Framework for Fake News Detection. Proceedings of the 2022 International Conference on Cyber Security, CSW ’22(1). https://doi.org/10.1145/3584714.3584722
+
+Corvite, S., Zhang, B. Z., & Haimson, O. L. (2022). Social Media’s Role During Identity Changes Related to Major Life Events. Proceedings of the ACM on Human-Computer Interaction, 6(CSCW2), 1–22. https://doi.org/10.1145/3555219
 
 Imamura, T. (2017, January). 19 Real Events Caused by Fake News in the US | Marubeni Corporation. Www.marubeni.com. https://www.marubeni.com/en/research/potomac/backnumber/19.html
 
 LAU, K. (2020). An Improved Physical Lung Model for Teaching Lung Ventilation. The American Biology Teacher, 82(6), 413–415. JSTOR. https://www.jstor.org/stable/48734658
 
+Lüders, A., Dinkelberg, A., & Quayle, M. (2022). Becoming “us” in digital spaces: How online users creatively and strategically exploit social media affordances to build up social identity. Acta Psychologica, 228. https://doi.org/10.1016/j.actpsy.2022.103643
+
 Rajalaxmi, R. R., Narasimha Prasad, L. V., Janakiramaiah, B., Pavankumar, C. S., Neelima, N., & Sathishkumar, V. E. (2022). Optimizing Hyperparameters and Performance Analysis of LSTM Model in Detecting Fake News on Social media. ACM Transactions on Asian and Low-Resource Language Information Processing. https://doi.org/10.1145/3511897
 
 Scheffer, D. (2004). Lessons from the Rwandan Genocide. Georgetown Journal of International Affairs, 5(2), 125–132. https://www.jstor.org/stable/43134297?seq=1#page_scan_tab_contents
+
+Schmalz, D. L., Colistra, C. M., & Evans, K. E. (2014). Social Media Sites as a Means of Coping with a Threatened Social Identity. Leisure Sciences, 37(1), 20–38. https://doi.org/10.1080/01490400.2014.935835
 
 Seering, J., Ng, F., Yao, Z., & Kaufman, G. (2018). Applications of Social Identity Theory to Research and Design in Computer-Supported Cooperative Work. Proceedings of the ACM on Human-Computer Interaction, 2(CSCW), 1–34. https://doi.org/10.1145/3274771
 
