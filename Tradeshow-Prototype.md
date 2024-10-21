@@ -1,5 +1,5 @@
 # Tradeshow
-The _Fabricate_ prototype presented at the trade show allowed two players to interact with the system. This prototype iteration allowed two users to take turns playing the game, and kept score to see who correctly flagged the most news at the end. Two player functionality was introduced after our previous prototype, and allowed us to conduct user testing on the multiplayer aspects of the game. For this prototype, two users must both select an an article to edit, and flag various news articles as either 'fake' or 'real'.
+Our prototype was presented at the trade show as a two player version of _Fabricate_. This prototype iteration allowed two users to take turns interacting with the system, and kept score to see who correctly flagged the most news at the end. Two player functionality was introduced after our previous prototype, and allowed us to conduct user testing on the multiplayer aspects of the game. For this prototype, two users must both select an an article to edit, and flag various news articles as either 'fake' or 'real'.
 
 Another new feature integrated into the current iteration of _Fabricate_ is 'Discussion Time'. This temporarily prevented interaction with the screen to give the two users time for discussion. This aimed to promote collaboration - something that we saw increased fake news detection rates in user testing. We also wanted to promote shared learning, and skill sharing between users which can be done through discussion.
 
@@ -42,10 +42,10 @@ Figure 7 - Stall contents: poster, interactive game, paper activity, and rules.
 
 ![Stall Contents](https://github.com/user-attachments/assets/6d68c96d-bae0-4bb8-a6fd-dab04bea359c)
 
-# Implementation
-Originally, we wanted to have functional multiplayer on different devices using a server. However, due to time contraints and difficulty with implementation, this was replaced with two player functionality on the same devices.
+# Implementation 
 
-## Changes since previous milestone
+## New Features
+Since the previous milestone, we have added:
 - Two players being able to play simultaneously
 - More news articles that are all Australian for location specificity
 - Edited articles appearing in the pool of flaggable articles with edited headline and blurb
@@ -54,8 +54,31 @@ Originally, we wanted to have functional multiplayer on different devices using 
 - Player inputted nicknames appearing on each page
 
 ## Fully Implemented Features
+Currently, we have fully implemented:
 - Consistent nicknames and colours for each player
-- Editable articles that cannot be empty that appear when flagging
-- 
+- Editable articles that appear when flagging
+- Articles that can be flagged. If flagged correctly, users will recieve a point for each article
+- Recently published Australian news articles to edit
 
 ## Simulated Features
+However, simulated aspects of the prototype include:
+- Loading screens with simulated online players
+- News articles are not pulled directly from the web
+- Two player functionality on the same device to simulate an online game
+- Results page awards are randomly assigned
+
+## Code Overview
+_Fabricate_ was coded with HTML, CSS and JavaScript. The news articles were added manually in an array, e.g. the 'paracetamol' article:
+
+`{ 
+            title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", 
+            blurb: "Carcinogenic chemicals have been found in paracetamol in a Sydney pharmacy, which can catalyse deadly cancer cells.", 
+            image: '/Fabricate/assets/pills.jpg',
+            real: false
+ },`
+
+## Future Features
+If another iteration of _Fabricate_ were to be created, key features to add would include:
+- UI Overhaul with animations, music etc. to create a fun party game feel
+- Multiplayer server with awards accurately given to players
+- Option for local multiplayer with a shared screen
