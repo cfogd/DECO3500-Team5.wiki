@@ -29,7 +29,11 @@ Our solution promotes learning through exposure and action, encouraging critical
 
 ## Process
 Our process was separated into four main stages categorised by what each deadline required of us as we progressed through our ideation process. The first was the initial ideation for the Design Proposal; during this stage we ended up choosing our domain of fake news and the human aspect of why people believe it and why it is spread. It took us a while to come to a final decision on what problem space we wanted to focus on so most of this section was spent on brainstorming and developing the proposal materials.
- 
+![Design Proposal Slides](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Proposal%20slides.png?raw=true)
+Figure 5. Design Proposal Slides - two main slides taken from our proposal powerpoint
+![Design Proposal Brainstorming](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Brainstorm.png?raw=true)
+Figure 6. Brainstorming Activity - image of the whiteboard during the brainstorming stage
+
 The second stage was our preparation for the first standup presentation and at this point our design process was predominantly focused around gathering the information on which to build our ideas from. This stage involved a lot of information gathering via interviews and a probe, and a lot of summarisation in order to use the information gathered effectively.
 We came up with two different prototypes in this stage, one for Fabricate and one for an eye-tracking validity checker, however only Fabricate got further developed into a paper prototype. This is also the point in which the wiki started to be utilised in order to record our progress.
  
