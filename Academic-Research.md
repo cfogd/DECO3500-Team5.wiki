@@ -83,7 +83,7 @@ Scheffer, D. (2004). Lessons from the Rwandan Genocide. Georgetown Journal of In
 Seering, J., Ng, F., Yao, Z., & Kaufman, G. (2018). Applications of Social Identity Theory to Research and Design in Computer-Supported Cooperative Work. Proceedings of the ACM on Human-Computer Interaction, 2(CSCW), 1–34. https://doi.org/10.1145/3274771
 
 Stephansen, H. C., & Couldry, N. (2014). Understanding micro-processes of community building and mutual learning on Twitter: a “small data” approach. Information, Communication & Society, 17(10), 1212–1227. https://doi.org/10.1080/1369118x.2014.902984
-‌
+
 Tandoc, E. C., Lim, Z. W., & Ling, R. (2018). Defining “Fake News.” Digital Journalism, 6(2), 137–153. https://doi.org/10.1080/21670811.2017.1360143
 
 Vasu, N., Ang, B., Teo, T.-A., Jayakumar, S., Faizal, M., & Ahuja, J. (2018). International Responses to Fake News. JSTOR. http://www.jstor.org/stable/resrep17648.8
