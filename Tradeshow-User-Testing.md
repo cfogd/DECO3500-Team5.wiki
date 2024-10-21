@@ -61,7 +61,7 @@ Guests enjoyed creating their own, but also reading through what others had left
 
 ![20241014_154901](https://github.com/user-attachments/assets/df9741b2-d5d0-4497-97e8-0294d6f38715)
 
-Figure 1. Close up of some of the fake news articles the stall visitors made
+Figure 2. Close up of some of the fake news articles the stall visitors made
 
 
 # Tradeshow User Testing - High Fidelity Prototype (Two Player)
