@@ -80,13 +80,23 @@ People interacted differently between the paper prototype (writing fake news wit
 
 Depending on the guests who were playing the game, there were different levels of user discussion. Some groups took the time provided in the waiting screen to discuss with other members if they thought the article was true or false. However, most players did not want to give their opponent an advantage so kept quiet on their insights into the article.
 
-### Feedback from guests
+### Feedback from Guests
 1. Discussion stage of the game should not stop people from voting.
 1. Discussion screen should take less time. This was feedback we did act on to update our prototype during guest demonstrations. Our original time was too long (10 second), and for the demonstrations it was obviously too long a period where players could not interact with anything on the screen.
 1. Discussion screen should only appear if the players want the game to be on a time limit, or want to add difficulty. The timer cut into players discussing the articles.
 1. Timer should run out automatically once everyone has voted.
 1. Articles all to do with specific topics was recommended by guest players.
 1. Quotation from a player "yea no that's actually pretty cool. I'd play that"
+
+### Positives with Current _Fabricate_ System
+* Easy for users to understand the game and how to play
+* Easy for users to interact with the system - no confusion
+* Players enjoyed the game
+* Players enjoyed the creative writing aspects, and the freedom they were granted on how much or how little they wanted to edit the article
+* Players enjoyed being sneaky with how they were altering the article to confuse their opponents
+* Players enjoyed trying to achieve higher points than their opponent
+* Players appreciated the ability to see which articles they correctly or incorrectly categorised at the end of the game
+* Players liked the ability to discuss answers with the other player (this feature was not always used) 
 
 ### Future directions
 Our observations from user testing conducted at the trade show was insightful into the future directions we could take with our application. We overall received positive feedback from the test users who interacted with our digital prototype, and equally positive reception to the paper version of creating fake news.
