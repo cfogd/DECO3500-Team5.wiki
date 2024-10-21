@@ -81,7 +81,7 @@ real: false
 The consistent variables throughout the game, such as inputted nicknames, colours and edited article content, were implemented using JavaScript's `localStorage` variable type, which can be accessed from any JS file.
 
 The timer feature works with the function `startTimer()`, that processes every second with a timeout, and progresses the progress bar.
-`// Function to start the timer
+// Function to start the timer
 function startTimer() {
     countdownInterval = setInterval(() => {
         if (timeRemaining > 0) {
@@ -98,7 +98,7 @@ function startTimer() {
             autoSelectArticle();
         }
     }, 1000);
-}`
+}
 
 ## Future Features
 If another iteration of _Fabricate_ were to be created, key features to add would include:
