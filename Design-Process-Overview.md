@@ -45,9 +45,9 @@ We came up with two different prototypes in this stage, one for Fabricate and on
 Figure 7. User Research Planning - image of the whiteboard during the user research stage
 
 
-![Interview Planning](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Interview%20aims.png?raw=true)
+![Interview Analysis](https://github.com/cfogd/DECO3500-Team5/blob/f64427deac38ad1a449c024923c67d1f2e494052/wiki-images/user_miro.jpg)
 
-Figure 8. Interview Planning - google doc containing our plans for what we want to gain from our interviews
+Figure 8. Interview Analysis - miro board where interview and prob answers were grouped and analysed
 
 
 ![Prototype Brainstorming](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Prototype%20planning.png?raw=true)
@@ -61,22 +61,29 @@ Figure 10. Prototype Wireframe - image of our first prototype design
 
  
 The third stage was the preparation for the second standup, at this stage we had stuck to the idea of Fabricate, so we began iterating and refining the design utilising user testing. 
-We created another paper wireframe of the app to test layout of features and visualise playability. We then did a paper sorting game where users sorted real articles from fake to see how users looked at news articles, the time it took them to analyse them and more for us to consider in our game design.
-A Figma model was made with limited elements of user interaction. This allowed us to gain feedback through think aloud testing on what features were essential for functionality, how easy it was to navigate, and whether users enjoyed the game concept. From this testing we found that users enjoyed the concept and wished to play it with friends, the navigation was easy, but some tweaks could be made to the design, particularly on the aesthetics of the pages.
+We created another paper wireframe of the app to test layout of features and visualise playability. 
 
 ![Prototype Wireframe 2](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.1.jpg?raw=true)
 
 Figure 11. Prototype Wireframe 2 - image of our second prototype design
 
+We then did a paper sorting game where users sorted real articles from fake to see how users looked at news articles, the time it took them to analyse them and more for us to consider in our game design.
+
+![News Sorting](https://github.com/cfogd/DECO3500-Team5/blob/f64427deac38ad1a449c024923c67d1f2e494052/wiki-images/news_sorting.png)
+
+Figure 12. News Sorting Activity
+
+A Figma model was made with limited elements of user interaction. This allowed us to gain feedback through think aloud testing on what features were essential for functionality, how easy it was to navigate, and whether users enjoyed the game concept. From this testing we found that users enjoyed the concept and wished to play it with friends, the navigation was easy, but some tweaks could be made to the design, particularly on the aesthetics of the pages.
+
 ![Prototype Figma](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/figma.png?raw=true)
 
-Figure 12. Prototype Figma - image of our figma prototype
+Figure 13. Prototype Figma - image of our figma prototype
 
 From this testing, we then created a functional prototype using javascript, html and css so that users could conduct testing on the game itself.
 
 ![Coded Prototype](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/functional%20prototype%20version%201.png?raw=true)
 
-Figure 13. Coded Prototype - image of our coded prototype
+Figure 14. Coded Prototype - image of our coded prototype
 
 
 The fourth and final stage was the preparation for the tradeshow and mostly consisted of finishing up the prototype so it could portray how the game would work and also making the materials for the tradeshow and the final submission. In this stage, the majority of the functionality was implemented into the prototype and the poster, booth design, and final wiki documentation was implemented. Before and during the tradeshow we collected user feedback on the final prototype. We found that players enjoyed the game and it was straightforward, however some users found it difficult to come up with fake news topics to write and some found disadvantage when looking at unfamiliar article topics. With future work, improvements will be made to provide users with prompts for ways to alter news, and articles will be more contextualised to users interests and knowledge. 
@@ -84,11 +91,11 @@ The fourth and final stage was the preparation for the tradeshow and mostly cons
 
 ![Final Coded Prototype Flag Article](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png?raw=true)
 
-Figure 14. Final Coded Prototype Flag Article - image of our final prototype on the 'flag article' page
+Figure 15. Final Coded Prototype Flag Article - image of our final prototype on the 'flag article' page
 
 ![Final Coded Prototype Article Choice](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png?raw=true)
 
-Figure 15. Final Coded Prototype Article Choice - image of our final prototype on the 'choose article' page
+Figure 16. Final Coded Prototype Article Choice - image of our final prototype on the 'choose article' page
 
 There were some limitations in our final product due to time constraints and a lack of familiarity with mobile programming. We made a web prototype of a mobile game and were unable to integrate multiplayer over multiple devices, however we made sure to integrate a two player simulated game to successfully communicate the idea and properly test it with the given time.
 
