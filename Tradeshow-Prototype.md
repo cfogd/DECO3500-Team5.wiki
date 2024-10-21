@@ -43,8 +43,19 @@ Figure 7 - Stall contents: poster, interactive game, paper activity, and rules.
 ![Stall Contents](https://github.com/user-attachments/assets/6d68c96d-bae0-4bb8-a6fd-dab04bea359c)
 
 # Implementation
-Originally, 
+Originally, we wanted to have functional multiplayer on different devices using a server. However, due to time contraints and difficulty with implementation, this was replaced with two player functionality on the same devices.
+
+## Changes since previous milestone
+- Two players being able to play simultaneously
+- More news articles that are all Australian for location specificity
+- Edited articles appearing in the pool of flaggable articles with edited headline and blurb
+- Score for each player that is shown at the end of the round
+- Random colour assigned to each player that stays conistent
+- Player inputted nicknames appearing on each page
 
 ## Fully Implemented Features
+- Consistent nicknames and colours for each player
+- Editable articles that cannot be empty that appear when flagging
+- 
 
 ## Simulated Features
