@@ -1,4 +1,4 @@
-# Design Overview
+# Design Process Overview
 
 ## Conference Poster & Promotional Material
 ![A2 Exhibit Poster](https://github.com/cfogd/DECO3500-Team5/blob/15d925631df853bd19b3044697fcf5aac780ab84/wiki-images/fabricate_poster.png)
