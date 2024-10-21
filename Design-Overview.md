@@ -3,10 +3,13 @@
 ## Conference Poster & Promotional Material
 ![A2 Exhibit Poster](https://github.com/cfogd/DECO3500-Team5/blob/15d925631df853bd19b3044697fcf5aac780ab84/wiki-images/fabricate_poster.png)
 Figure 1. A2 Exhibit Poster
+
 ![A2 Exhibit Promotional Material](https://github.com/cfogd/DECO3500-Team5/blob/231e5db2d077f77b020cd9c818bff63b5da335f8/wiki-images/fabricate_social_and_mobile_exhibit.png)
 Figure 2. Exhibit Promotional Material - poster on the social and mobile aspects of _Fabricate_
+
 ![A2 Exhibit Setup](https://github.com/cfogd/DECO3500-Team5/blob/25526fd06764dcf478fefac860fbe815471549a1/wiki-images/Exhibit%20Setup.jpg)
 Figure 3. Exhibit Poster Setup at Booth
+
 ![A2 Exhibit Activity](https://github.com/cfogd/DECO3500-Team5/blob/25526fd06764dcf478fefac860fbe815471549a1/wiki-images/Exhibit%20Activity.jpg)
 Figure 4. Activity at Booth - create you own fake news to be displayed
 
