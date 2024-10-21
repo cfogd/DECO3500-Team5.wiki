@@ -9,3 +9,14 @@ Figure 2. Overall view of the stall with set up and chairs
 Figure 3. Close up of stall contents: poster, interactive game, paper activity, and rules.
 
 # Tradeshow Prototype
+
+>>> Images of the prototype on screen game
+
+
+The game presented at the trade show as a two player version of _Fabricate_. This digital prototype allowed two users to take turns interacting with the _Fabricate_ system, and allow for at the end of the game the two players too see who correctly sorted the most news. This ability to have two players was introduced since our previous prototype, and allowed us to begin user testing on the multiplayer aspects of the game. _Fabricate_ still had the two users select an an article to edit. Both users had to sort through news articles they were provided with and sort them into 'true' or 'false' categories.
+
+A new feature integrated into _fabricate_ was the 'Discussion Time'. This paused the user from being allowed to interact with the screen, and give the two users time to interaction, and discussion. This aimed to promote collaboration - something that we saw increased fake news detection rates in user testing. We also wanted to promote shared learning, and skill sharing between users which can be done through discussion.
+
+Results of the user testing are available [here](https://github.com/cfogd/DECO3500-Team5/wiki/Tradeshow-User-Testing).
+
+We observed that people were easily able to interact with the system with no prompting from stall runners, and people enjoyed interacting with the system.
