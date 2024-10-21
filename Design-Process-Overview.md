@@ -120,12 +120,11 @@ Third phase:
 * Zi: Coding the prototype, think alouds
  
 Fourth phase:
-* Talia: Wiki overview
-* Catherine: Posters, booth design, booth activity
-* Matt: Coding the prototype
-* Emily: Posters, booth activity
-* Zi: Coding the prototype
-* All: Tradeshow presenter, final wiki content
+* Talia: Wiki overview, tradeshow presenter, final wiki content
+* Catherine: Posters, booth design, booth activity, tradeshow presenter, final wiki content
+* Matt: Coding the prototype, tradeshow presenter, final wiki content
+* Emily: Posters, booth activity, tradeshow presenter, final wiki content
+* Zi: Coding the prototype, tradeshow presenter, final wiki content
 
 ## Reference List
 Imamura, T. (2017). 19 Real Events Caused by Fake News in the US | Marubeni Corporation. [online] www.marubeni.com. Available at: https://www.marubeni.com/en/research/potomac/backnumber/19.html.
