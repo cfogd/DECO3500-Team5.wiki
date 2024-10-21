@@ -1,6 +1,4 @@
-# Design Process Overview
-
-## Conference Poster & Promotional Material
+# Conference Poster & Promotional Material
 ![A2 Exhibit Poster](https://github.com/cfogd/DECO3500-Team5/blob/15d925631df853bd19b3044697fcf5aac780ab84/wiki-images/fabricate_poster.png)
 Figure 1. A2 Exhibit Poster
 
@@ -13,21 +11,21 @@ Figure 3. Exhibit Poster Setup at Booth
 ![A2 Exhibit Activity](https://github.com/cfogd/DECO3500-Team5/blob/25526fd06764dcf478fefac860fbe815471549a1/wiki-images/Exhibit%20Activity.jpg)
 Figure 4. Activity at Booth - create you own fake news to be displayed
 
-## Prototype
+# Prototype
 1. Clone this repository (https://github.com/cfogd/DECO3500-Team5)
 2. Open in a code editor
 3. Open index.html in a browser
 4. Have fun with a friend! (The prototype is 2 player)
 
 
-## Summary
+# Summary
 The problem our team has worked to address with our prototype is the lack of media literacy in this time of mass online content (Vosoughi, Roy and Aral, 2018). Through academic and user research, we found that people often struggle to detect misinformation and many do not want to do additional research to verify articles. We also found that people are more likely to share misinformation when it aligns with their personal values to gain favour in online groups (Seering et al., 2018). This misinformation spreads easily through social media, influencing real world decisions and potentially creating dangers and emotional turmoil (Imamura, 2017). Interestingly, we found that people also enjoy sharing misinformation for entertainment when they recognise it as false. 
 
 Our solution, Fabricate, is a mobile party game for 2 to 6 players. Each player creates a fake news story from real headlines, aiming to trick their friends while trying to identify the fake stories made by others. There are two ways to win: correctly identifying the most articles or fooling the most people with your own. Once players join a lobby, they choose between two real news articles, modify one to make it fake, and submit it along with the unedited one. After submission or when time runs out, players discuss the articles and vote on whether they think they're real or fake. The results page at the end shows fun statistics on how everyone performed and individual statistics on the articles they guessed correctly. 
 
 Our solution promotes learning through exposure and action, encouraging critical thinking and raising awareness of how easily news can be manipulated and shared. By making this process collaborative, fun, and competitive, we aim to engage users and improve their detection skills.
 
-## Process
+# Process
 Our process was separated into four main stages categorised by what each deadline required of us as we progressed through our ideation process. The first was the initial ideation for the Design Proposal; during this stage we chose our domain of fake news and the human aspect of why people believe it and why it is spread. We did this by conducting academic research on fake news and social identity theory.
 
 ![Design Proposal Slides](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/Proposal%20slides.png?raw=true)
