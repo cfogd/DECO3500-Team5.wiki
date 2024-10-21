@@ -6,13 +6,13 @@ Results of the user testing are available [here](https://github.com/cfogd/DECO35
 
 We observed that people were easily able to interact with the system with little prompting from stall runners, and users expressed their enjoyment.
 
-<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" width="420" height="500">
+<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" width="420" height="500" object-fit="contain">
 
-<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png" width="420" height="500">
+<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png" width="420" height="500" object-fit="contain">
 
-<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png" width="420" height="500">
+<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png" width="420" height="500" object-fit="contain">
 
-<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/results.png" width="420" height="500">
+<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/results.png" width="420" height="500" object-fit="contain">
 
 # Tradeshow Stall
 
