@@ -6,7 +6,7 @@ Results of the user testing are available [here](https://github.com/cfogd/DECO35
 
 We observed that people were easily able to interact with the system with little prompting from stall runners, and users expressed their enjoyment.
 
-<a href="Homepage"><img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" align="left" height="500" width="500"></a>
+<a href="Homepage"><img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" align="left" width="400"></a>
 
 ![Homepage](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png)
 
