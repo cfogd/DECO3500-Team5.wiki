@@ -66,20 +66,33 @@ A Figma model was made with limited elements of user interaction. This allowed u
 
 ![Prototype Wireframe 2](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.1.jpg?raw=true)
 
-Figure 10. Prototype Wireframe 2 - image of our second prototype design
+Figure 11. Prototype Wireframe 2 - image of our second prototype design
 
 ![Prototype Figma](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/figma.png?raw=true)
 
-Figure 11. Prototype Figma - image of our figma prototype
+Figure 12. Prototype Figma - image of our figma prototype
 
 From this testing, we then created a functional prototype using javascript, html and css so that users could conduct testing on the game itself.
 
 ![Coded Prototype](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/functional%20prototype%20version%201.png?raw=true)
 
-Figure 12. Coded Prototype - image of our coded prototype
+Figure 13. Coded Prototype - image of our coded prototype
 
 
 The fourth and final stage was the preparation for the tradeshow and mostly consisted of finishing up the prototype so it could portray how the game would work and also making the materials for the tradeshow and the final submission. In this stage, the majority of the functionality was implemented into the prototype and the poster, booth design, and final wiki documentation was implemented. Before and during the tradeshow we collected user feedback on the final prototype. We found that players enjoyed the game and it was straightforward, however some users found it difficult to come up with fake news topics to write and some found disadvantage when looking at unfamiliar article topics. With future work, improvements will be made to provide users with prompts for ways to alter news, and articles will be more contextualised to users interests and knowledge. 
+
+![Poster](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_poster.png?raw=true)
+
+Figure 14. Poster - image of our A3 poster
+
+
+![Final Coded Prototype Flag Article](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png?raw=true)
+
+Figure 15. Final Coded Prototype Flag Article - image of our final prototype on the 'flag article' page
+
+![Final Coded Prototype Article Choice](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png?raw=true)
+
+Figure 16. Final Coded Prototype Article Choice - image of our final prototype on the 'choose article' page
 
 There were some limitations in our final product due to time constraints and a lack of familiarity with mobile programming. We made a web prototype of a mobile game and were unable to integrate multiplayer over multiple devices, however we made sure to integrate a two player simulated game to successfully communicate the idea and properly test it with the given time.
 
