@@ -77,6 +77,7 @@ We also did academic research into social identity theory to gain an understandi
 * Social media facilitates indirect interactions that allow individuals to form communities and build identities based on shared experiences and attitudes, enhancing social identity exploration (Lüders et al., 2022)
 * The reliance on social media can create a negative feedback loop for young users, where their identities are constantly scrutinized, making it difficult for them to disengage and rebuild their social identities (Schmalz et al., 2014)
 * Users often curate their online presence to manage how they are perceived by others, which can lead to disingenuous behavior as they seek validation through likes and shares (Corvite et al., 2022)
+
 This means that people may be more willing to believe and share false news online because it aligns with their social identity, and therefore they can gain favour with their groups.
 
 # References
