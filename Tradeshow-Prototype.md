@@ -78,7 +78,7 @@ _Fabricate_ was coded with HTML, CSS and JavaScript. The news articles were adde
             image: '/Fabricate/assets/pills.jpg',
 
             real: false
- },`
+},`
 
 ## Future Features
 If another iteration of _Fabricate_ were to be created, key features to add would include:
