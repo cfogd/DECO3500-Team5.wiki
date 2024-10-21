@@ -7,26 +7,33 @@ Results of the user testing are available [here](https://github.com/cfogd/DECO35
 We observed that people were easily able to interact with the system with little prompting from stall runners, and users expressed their enjoyment.
 
 Figure 1 - Prototype homepage
+
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" width="500">
 
 Figure 2 - Choose article page
+
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png" width="500">
 
 Figure 3 - Flag articles page
+
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png" width="500">
 
 Figure 4 - Results page
+
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/results.png" width="500">
 
 # Tradeshow Stall
 
 Figure 5 - Tradeshow Stall
+
 ![Stall](https://github.com/user-attachments/assets/b869c336-0301-433a-a88b-0932bf5727a0)
 
 Figure 6 - Users interacting with stall
+
 ![Stall Interaction](https://github.com/user-attachments/assets/07b79d75-e870-496d-bfac-d8ed24eba80d)
 
 Figure 7 - Stall contents: poster, interactive game, paper activity, and rules.
+
 ![Stall Contents](https://github.com/user-attachments/assets/6d68c96d-bae0-4bb8-a6fd-dab04bea359c)
 
 # Tradeshow Prototype Code
