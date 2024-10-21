@@ -71,10 +71,12 @@ However, simulated aspects of the prototype include:
 ## Code Overview
 _Fabricate_ was coded with HTML, CSS and JavaScript. The news articles were added manually in an array with a boolean variable indicating whether it is real or fake; e.g. the 'paracetamol' article:
 
-`title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", 
+`
+title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", 
 blurb: "Carcinogenic chemicals have been found in paracetamol in a Sydney pharmacy, which can catalyse deadly cancer cells.", 
 image: '/Fabricate/assets/pills.jpg',
-real: false`
+real: false
+`
 
 The consistent variables throughout the game, such as inputted nicknames, colours and edited article content, were implemented using JavaScript's `localStorage` variable type, which can be accessed from any JS file.
 
