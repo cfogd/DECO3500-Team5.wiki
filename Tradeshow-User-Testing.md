@@ -73,7 +73,7 @@ Figure 3. Players interacting with _Fabricate_
 ![20241014_150552](https://github.com/user-attachments/assets/0c307fdf-f7a4-4eae-948a-f4799f1c9c7d)
 Figure 4. Players interacting with _Fabricate_, and a view of what is on the screen
 
->>>> ADD IMAGES OF FROM THE GAME
+[Images](https://github.com/cfogd/DECO3500-Team5/wiki/Tradeshow-Prototype#tradeshow-prototype) of _Fabricate_ digital prototype used at trade show.
 
 ### Observations
 People interacted differently between the paper prototype (writing fake news with their selected image as discussed above), and the digital prototype. When approaching the digital prototype the players were much more serious. Against opponents players acted a lot more sneaky with how they changed their article's content. Typically, players only changed key words or small phrases. Players reduced their creativity to keep the content of their article believable with the image they were provided with. People still enjoyed the game, and commented on if they found an article they were reading or ridiculous.
