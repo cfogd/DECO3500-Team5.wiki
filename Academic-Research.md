@@ -10,6 +10,9 @@ We conducted academic research into fake news as a problem space, existing solut
 * Fake news has strong engagement, fact checking needs to be more accessible (Zhou & Zafarani, 2020)
 * Ways to prevent fact checking biases/fraud need to be created to have accurate and fair detection (Zhou & Zafarani, 2020)
 
+<img width="584" alt="image" src="https://github.com/user-attachments/assets/040e8bec-328f-45a8-b80b-fd23d2fbed81">
+Figure 1. Fake news lifecycle (Zhou, et al., 2021)
+
 
 ## Fake news and people
 * People share fake news (Tandoc, et al., 2018)
@@ -23,6 +26,10 @@ We conducted academic research into fake news as a problem space, existing solut
 * “many people interpret scientific facts as political constructs rather than objective evidence of testable and verifiable observation.” (LAU, 2020)
 * People are more likely to believe fake news if it aligns with their biases, individual biases affect news perception (LAU, 2020)
 * Peoples trust in the media is very low, showing a need to decrease false news to increase public trust (Scheffer, 2004)
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/ce9e1b93-a3bd-4332-b244-b353b44c5ea7">
+Figure 2. Table with a list of social theories as to why people behave as they do with fake news (Zhou, et al., 2021). Th table relates psychological, philosophy, and economics to the understanding, absorption, spreading, and acceptance of news related items.
+
 
 ## Target audience
 **Young, educated people who regularly participate in an online social community**
