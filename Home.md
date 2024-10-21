@@ -2,7 +2,7 @@ Welcome to the DECO3500 Team 5 wiki! Please find the list of available pages bel
 
 ## Navigation
 
-[Design Overview](https://github.com/cfogd/DECO3500-Team5/wiki/Design-Overview)
+[Design Process Overview](https://github.com/cfogd/DECO3500-Team5/wiki/Design-Process-Overview)
 
 [Ethical Considerations](https://github.com/cfogd/DECO3500-Team5/wiki/Ethical-Considerations)
 
