@@ -8,6 +8,7 @@ We observed that people were easily able to interact with the system with little
 
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/homepage.png" width="420">
 
+<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png" width="420">
 
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png" width="420">
 
