@@ -59,6 +59,7 @@ Currently, we have fully implemented:
 - Editable articles that appear when flagging
 - Articles that can be flagged. If flagged correctly, users will recieve a point for each article
 - Recently published Australian news articles to edit
+- Timer for the choose and flag articles pages that progresses if it runs out
 
 ## Simulated Features
 However, simulated aspects of the prototype include:
@@ -70,12 +71,14 @@ However, simulated aspects of the prototype include:
 ## Code Overview
 _Fabricate_ was coded with HTML, CSS and JavaScript. The news articles were added manually in an array with a boolean variable indicating whether it is real or fake; e.g. the 'paracetamol' article:
 
-`{ 
-            title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", 
-            blurb: "Carcinogenic chemicals have been found in paracetamol in a Sydney pharmacy, which can catalyse deadly cancer cells.", 
-            image: '/Fabricate/assets/pills.jpg',
-            real: false
-},`
+`title: "‘Be wary’: Aussie doctor exposes 'deadly' paracetamol contamination", 
+blurb: "Carcinogenic chemicals have been found in paracetamol in a Sydney pharmacy, which can catalyse deadly cancer cells.", 
+image: '/Fabricate/assets/pills.jpg',
+real: false`
+
+The consistent variables throughout the game, such as inputted nicknames, colours and edited article content, were implemented using JavaScript's `localStorage` variable type, which can be accessed from any JS file.
+
+The timer feature 
 
 ## Future Features
 If another iteration of _Fabricate_ were to be created, key features to add would include:
