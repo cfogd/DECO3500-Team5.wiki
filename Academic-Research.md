@@ -28,6 +28,7 @@ Figure 1. Fake news lifecycle (Zhou, et al., 2021)
 * Peoples trust in the media is very low, showing a need to decrease false news to increase public trust (Scheffer, 2004)
 
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/ce9e1b93-a3bd-4332-b244-b353b44c5ea7">
+
 Figure 2. Table with a list of social theories as to why people behave as they do with fake news (Zhou, et al., 2021). Th table relates psychological, philosophy, and economics to the understanding, absorption, spreading, and acceptance of news related items.
 
 
