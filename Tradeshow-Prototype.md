@@ -10,11 +10,9 @@ We observed that people were easily able to interact with the system with little
 
 <img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png" align="right" width="420">
 
-![Choose Article](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/choose-article.png)
+<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png" align="right" width="420">
 
-![Flag Article](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/flag-article.png)
-
-![Results](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/results.png)
+<img src="https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/prototype/results.png" align="right" width="420">
 
 # Tradeshow Stall
 
