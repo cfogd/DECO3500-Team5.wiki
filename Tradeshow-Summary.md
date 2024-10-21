@@ -1,4 +1,4 @@
-# Prototype Created
+# Prototype
 Our prototype was as a two player version of _Fabricate_ at the trade show. This digital prototype allowed two users to take turns interacting with the _Fabricate_ system, and allow for at the end of the game the two players to see who correctly sorted the most news. This ability to have two players was introduced since our previous prototype, and allowed us to begin user testing on the multiplayer aspects of the game. _Fabricate_ still had the two users select an an article to edit. Both users had to sort through news articles they were provided with and sort them into 'true' or 'false' categories.
 
 A new feature integrated into fabricate was the 'Discussion Time'. This paused the user from being allowed to interact with the screen, and give the two users time to interaction, and discussion. This aimed to promote collaboration - something that we saw increased fake news detection rates in user testing. We also wanted to promote shared learning, and skill sharing between users which can be done through discussion.
