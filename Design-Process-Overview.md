@@ -57,14 +57,27 @@ Figure 9. Prototype Brainstorming - google doc containing our prototype brainsto
 
 ![Prototype Wireframe](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/paper_prototype.jpg?raw=true)
 
-Figure 9. Prototype Wireframe - image of our first prototype design
+Figure 10. Prototype Wireframe - image of our first prototype design
 
  
 The third stage was the preparation for the second standup, at this stage we had stuck to the idea of Fabricate, so we began iterating and refining the design utilising user testing. 
-We created a paper wireframe of the app to test layout of features and visualise playability. We then did a paper sorting game where users sorted real articles from fake to see how users looked at news articles, the time it took them to analyse them and more for us to consider in our game design.
+We created another paper wireframe of the app to test layout of features and visualise playability. We then did a paper sorting game where users sorted real articles from fake to see how users looked at news articles, the time it took them to analyse them and more for us to consider in our game design.
 A Figma model was made with limited elements of user interaction. This allowed us to gain feedback through think aloud testing on what features were essential for functionality, how easy it was to navigate, and whether users enjoyed the game concept. From this testing we found that users enjoyed the concept and wished to play it with friends, the navigation was easy, but some tweaks could be made to the design, particularly on the aesthetics of the pages.
 
+![Prototype Wireframe 2](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/fabricate_p2.1.jpg?raw=true)
+
+Figure 10. Prototype Wireframe 2 - image of our second prototype design
+
+![Prototype Figma](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/figma.png?raw=true)
+
+Figure 11. Prototype Figma - image of our figma prototype
+
 From this testing, we then created a functional prototype using javascript, html and css so that users could conduct testing on the game itself.
+
+![Coded Prototype](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/functional%20prototype%20version%201.png?raw=true)
+
+Figure 12. Coded Prototype - image of our coded prototype
+
 
 The fourth and final stage was the preparation for the tradeshow and mostly consisted of finishing up the prototype so it could portray how the game would work and also making the materials for the tradeshow and the final submission. In this stage, the majority of the functionality was implemented into the prototype and the poster, booth design, and final wiki documentation was implemented. Before and during the tradeshow we collected user feedback on the final prototype. We found that players enjoyed the game and it was straightforward, however some users found it difficult to come up with fake news topics to write and some found disadvantage when looking at unfamiliar article topics. With future work, improvements will be made to provide users with prompts for ways to alter news, and articles will be more contextualised to users interests and knowledge. 
 
