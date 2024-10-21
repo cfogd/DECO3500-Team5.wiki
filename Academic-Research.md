@@ -11,6 +11,7 @@ We conducted academic research into fake news as a problem space, existing solut
 * Ways to prevent fact checking biases/fraud need to be created to have accurate and fair detection (Zhou & Zafarani, 2020)
 
 <img width="584" alt="image" src="https://github.com/user-attachments/assets/040e8bec-328f-45a8-b80b-fd23d2fbed81">
+
 Figure 1. Fake news lifecycle (Zhou, et al., 2021)
 
 
