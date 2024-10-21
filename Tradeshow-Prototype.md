@@ -20,3 +20,5 @@ A new feature integrated into _fabricate_ was the 'Discussion Time'. This paused
 Results of the user testing are available [here](https://github.com/cfogd/DECO3500-Team5/wiki/Tradeshow-User-Testing).
 
 We observed that people were easily able to interact with the system with no prompting from stall runners, and people enjoyed interacting with the system.
+
+# Tradeshow Prototype Code Explanation
