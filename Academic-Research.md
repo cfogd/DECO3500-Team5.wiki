@@ -1,17 +1,36 @@
 # Fake News Research
+We conducted academic research into fake news as a problem space, existing solutions to fake news, and how peoples social identities are effected by social media and sharing news. This research allowed us to gain an initial idea of our problem space and along with user research, allowed us to narrow down our problem space to focus on media literacy surrounding fake news.
+
 ## Fake news problem space
 * Fake news: a combination of authenticity, intention, and news. The intentional or otherwise sharing of misinformation or information that doesn’t contain the entire unbiased truth (Zhou, et al., 2021)
 * Issues with software detecting if a statement is fake news - especially when the statement is on the spectrum of true to false, or a section of text that has multiple true or false statements in it (Rajalaxmi, et al., 2022)
+* The amount of fake news online is increasing (Vosoughi et al., 2018)
+* The news should have “an evidence-based, sceptical reliance on certain media sources and stories.” (Scheffer, 2004)
+* In some cases, fake news is useful, for example satire puts global issues into a comical and critical lens (Tandoc et al., 2018)
+* Fake news has strong engagement, fact checking needs to be more accessible (Zhou & Zafarani, 2020)
+* Ways to prevent fact checking biases/fraud need to be created to have accurate and fair detection (Zhou & Zafarani, 2020)
+
 
 ## Fake news and people
 * People share fake news (Tandoc, et al., 2018)
 * People believe fake news (Tandoc, et al., 2018)
 * People make concrete decisions, and actions based on fake news (Tandoc, et al., 2018)
+* The spread of fake news is dangerous and can lead to real world consequences (Vosoughi et al., 2018)
+* Fake news on twitter is spread much faster and more broadly than truthful news (Vosoughi et al., 2018)
+* Fake news is more 'novel' than truthful news and people like to share novel stories (Vosoughi et al., 2018)
+* Stories that elicit strong emotions from readers (e.g. fear, surprise, disgust) are more likely to be shared, fake news takes advantage of this by playing on peoples emotions to get a strong response (Vosoughi et al., 2018)
+* Fake news can decrease peoples trust in genuine facts, such as scientific research (LAU, 2020)
+* “many people interpret scientific facts as political constructs rather than objective evidence of testable and verifiable observation.” (LAU, 2020)
+* People are more likely to believe fake news if it aligns with their biases, individual biases affect news perception (LAU, 2020)
+* Peoples trust in the media is very low, showing a need to decrease false news to increase public trust (Scheffer, 2004)
 
 ## Target audience
 **Young, educated people who regularly participate in an online social community**
-* Higher level of self belief in their ability to detect fake news than what is observed (Stephansen, et al., 2014)
-* Not aware of how much fake news they are exposed to/ how much fake news is out there (Stephansen, et al., 2014)
+* Because of the manipulative tactics that fake news uses, the sharing of fake news is likely to occur between family and friends rather than bots (Vosoughi et al., 2018)
+* There are high rates of people unable to differentiate between real and false news (Tandoc et al., 2018)
+* People underestimate the amount of fake news that is in circulation (Stephansen & Couldry, 2014)
+* Young people are more affected by the spread of misinformation (Stephansen & Couldry, 2014)
+* People with high education are more likely to be uninterested in fact checking news sources because they perceive themselves to already have the ability to do so even if this isn't true (Stephansen & Couldry, 2014)
 * Do not have time or desire to sit and learn about how to detect fake news
 
 
@@ -24,7 +43,9 @@
 
 
 ## Existing Work
-The website '[Ground News](https://ground.news)' aims to inform readers by simple numbers, colours, and spectrums what political ideas a news article reflects or has a bias towards.
+* The website '[Ground News](https://ground.news)' aims to inform readers by simple numbers, colours, and spectrums what political ideas a news article reflects or has a bias towards.
+* AI models that can be made into an app or browser extension to detect and filter fake news (Ameli et al., 2022)
+* A website where people can manually check news stories and refute inaccuracies and propaganda (Vasu et al., 2018). This was found to be largely successful, however it is a slow form of debunking which could cause issues (Vasu et al., 2018). For example, you need to have a willing userbase to do the research and debunking, and the fact checkers could have biases and incorrectly label an article as true or false (Vasu et al., 2018).
 
 Further research into [existing solutions](https://github.com/cfogd/DECO3500-Team5/wiki/Stand-Up-Two-Prototypes#existing-solutions) is available in our team's Wiki.
 
@@ -39,34 +60,8 @@ Interviews with our target audience to gauge feasibility and interest in the con
 Observations of our target audience reading fake news
 Further online research into the domain, problem space and solution space
 
-## What will be produced:
+## What will be Produced:
 A viable prototype to reduce the impact of fake news on our target audience
-
-We conducted academic research into fake news as a problem space, existing solutions to fake news, and how peoples social identities are effected by social media and sharing news. This research allowed us to gain an initial idea of our problem space and along with user research, allowed us to narrow down our problem space to focus on media literacy surrounding fake news.
-# Fake News Research
-From our research on fake news we found:
-* Fake news on twitter is spread much faster and more broadly than truthful news (Vosoughi et al., 2018)
-* The amount of fake news online is increasing (Vosoughi et al., 2018)
-* The spread of fake news is dangerous and can lead to real world consequences (Vosoughi et al., 2018)
-* Fake news is more 'novel' than truthful news and people like to share novel stories (Vosoughi et al., 2018)
-* Stories that elicit strong emotions from readers (e.g. fear, surprise, disgust) are more likely to be shared, fake news takes advantage of this by playing on peoples emotions to get a strong response (Vosoughi et al., 2018)
-* Because of the manipulative tactics that fake news uses, the sharing of fake news is likely to occur between family and friends rather than bots (Vosoughi et al., 2018)
-* Fake news can decrease peoples trust in genuine facts, such as scientific research (LAU, 2020)
-* “many people interpret scientific facts as political constructs rather than objective evidence of testable and verifiable observation.” (LAU, 2020)
-* People are more likely to believe fake news if it aligns with their biases, individual biases affect news perception (LAU, 2020)
-* Peoples trust in the media is very low, showing a need to decrease false news to increase public trust (Scheffer, 2004)
-* The news should have “an evidence-based, sceptical reliance on certain media sources and stories.” (Scheffer, 2004)
-* In some cases, fake news is useful, for example satire puts global issues into a comical and critical lens (Tandoc et al., 2018)
-* There are high rates of people unable to differentiate between real and false news (Tandoc et al., 2018)
-* Fake news has strong engagement, fact checking needs to be more accessible (Zhou & Zafarani, 2020)
-* Ways to prevent fact checking biases/fraud need to be created to have accurate and fair detection (Zhou & Zafarani, 2020)
-* People underestimate the amount of fake news that is in circulation (Stephansen & Couldry, 2014)
-* Young people are more affected by the spread of misinformation (Stephansen & Couldry, 2014)
-* People with high education are more likely to be uninterested in fact checking news sources because they perceive themselves to already have the ability to do so even if this isn't true (Stephansen & Couldry, 2014)
-
-We also looked at possible and existing solutions including:
-* AI models that can be made into an app or browser extension to detect and filter fake news (Ameli et al., 2022)
-* A website where people can manually check news stories and refute inaccuracies and propaganda (Vasu et al., 2018). This was found to be largely successful, however it is a slow form of debunking which could cause issues (Vasu et al., 2018). For example, you need to have a willing userbase to do the research and debunking, and the fact checkers could have biases and incorrectly label an article as true or false (Vasu et al., 2018).
 
 # Social Identity Theory Research
 * Social media facilitates indirect interactions that allow individuals to form communities and build identities based on shared experiences and attitudes, enhancing social identity exploration (Lüders et al., 2022)
