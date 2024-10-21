@@ -42,9 +42,53 @@ Further online research into the domain, problem space and solution space
 ## What will be produced:
 A viable prototype to reduce the impact of fake news on our target audience
 
+We conducted academic research into fake news as a problem space, existing solutions to fake news, and how peoples social identities are effected by social media and sharing news. This research allowed us to gain an initial idea of our problem space and along with user research, allowed us to narrow down our problem space to focus on media literacy surrounding fake news.
+# Fake News Research
+From our research on fake news we found:
+* Fake news on twitter is spread much faster and more broadly than truthful news (Vosoughi et al., 2018)
+* The amount of fake news online is increasing (Vosoughi et al., 2018)
+* The spread of fake news is dangerous and can lead to real world consequences (Vosoughi et al., 2018)
+* Fake news is more 'novel' than truthful news and people like to share novel stories (Vosoughi et al., 2018)
+* Stories that elicit strong emotions from readers (e.g. fear, surprise, disgust) are more likely to be shared, fake news takes advantage of this by playing on peoples emotions to get a strong response (Vosoughi et al., 2018)
+* Because of the manipulative tactics that fake news uses, the sharing of fake news is likely to occur between family and friends rather than bots (Vosoughi et al., 2018)
+* Fake news can decrease peoples trust in genuine facts, such as scientific research (LAU, 2020)
+* “many people interpret scientific facts as political constructs rather than objective evidence of testable and verifiable observation.” (LAU, 2020)
+* People are more likely to believe fake news if it aligns with their biases, individual biases affect news perception (LAU, 2020)
+* Peoples trust in the media is very low, showing a need to decrease false news to increase public trust (Scheffer, 2004)
+* The news should have “an evidence-based, sceptical reliance on certain media sources and stories.” (Scheffer, 2004)
+* In some cases, fake news is useful, for example satire puts global issues into a comical and critical lens (Tandoc et al., 2018)
+* There are high rates of people unable to differentiate between real and false news (Tandoc et al., 2018)
+* Fake news has strong engagement, fact checking needs to be more accessible (Zhou & Zafarani, 2020)
+* Ways to prevent fact checking biases/fraud need to be created to have accurate and fair detection (Zhou & Zafarani, 2020)
+* People underestimate the amount of fake news that is in circulation (Stephansen & Couldry, 2014)
+* Young people are more affected by the spread of misinformation (Stephansen & Couldry, 2014)
+* People with high education are more likely to be uninterested in fact checking news sources because they perceive themselves to already have the ability to do so even if this isn't true (Stephansen & Couldry, 2014)
+
+We also looked at possible and existing solutions including:
+* AI models that can be made into an app or browser extension to detect and filter fake news (Ameli et al., 2022)
+* A website where people can manually check news stories and refute inaccuracies and propaganda (Vasu et al., 2018). This was found to be largely successful, however it is a slow form of debunking which could cause issues (Vasu et al., 2018). For example, you need to have a willing userbase to do the research and debunking, and the fact checkers could have biases and incorrectly label an article as true or false (Vasu et al., 2018).
+
+
 # References
+Ameli, L., Shah, M., Farid, F., Bello, A., Fariza Sabrina, & Maurushat, A. (2022). AI and Fake News: A Conceptual Framework for Fake News Detection. Proceedings of the 2022 International Conference on Cyber Security, CSW ’22(1). https://doi.org/10.1145/3584714.3584722
+
+Imamura, T. (2017, January). 19 Real Events Caused by Fake News in the US | Marubeni Corporation. Www.marubeni.com. https://www.marubeni.com/en/research/potomac/backnumber/19.html
+
+LAU, K. (2020). An Improved Physical Lung Model for Teaching Lung Ventilation. The American Biology Teacher, 82(6), 413–415. JSTOR. https://www.jstor.org/stable/48734658
+
 Rajalaxmi, R. R., Narasimha Prasad, L. V., Janakiramaiah, B., Pavankumar, C. S., Neelima, N., & Sathishkumar, V. E. (2022). Optimizing Hyperparameters and Performance Analysis of LSTM Model in Detecting Fake News on Social media. ACM Transactions on Asian and Low-Resource Language Information Processing. https://doi.org/10.1145/3511897
-Stephansen, H. C., & Couldry, N. (2014). Understanding micro-processes of community building and mutual learning on Twitter: a “small data” approach. Information, Communication & Society, 17(10), 1212–1227. https://doi.org/10.1080/1369118X.2014.902984
-Tandoc, E. C., Lim, Z. W., & Ling, R. (2018). Defining "Fake News": A typology of scholarly definitions. Digital Journalism, 6(2), 137–153. https://doi.org/10.1080/21670811.2017.1360143 
-Zhou, X., & Zafarani, R. (2021). A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities. ACM Computing Surveys, 53(5), 1–40. https://doi.org/10.1145/3395046 
+
+Scheffer, D. (2004). Lessons from the Rwandan Genocide. Georgetown Journal of International Affairs, 5(2), 125–132. https://www.jstor.org/stable/43134297?seq=1#page_scan_tab_contents
+
+Seering, J., Ng, F., Yao, Z., & Kaufman, G. (2018). Applications of Social Identity Theory to Research and Design in Computer-Supported Cooperative Work. Proceedings of the ACM on Human-Computer Interaction, 2(CSCW), 1–34. https://doi.org/10.1145/3274771
+
+Stephansen, H. C., & Couldry, N. (2014). Understanding micro-processes of community building and mutual learning on Twitter: a “small data” approach. Information, Communication & Society, 17(10), 1212–1227. https://doi.org/10.1080/1369118x.2014.902984
+‌
+Tandoc, E. C., Lim, Z. W., & Ling, R. (2018). Defining “Fake News.” Digital Journalism, 6(2), 137–153. https://doi.org/10.1080/21670811.2017.1360143
+
+Vasu, N., Ang, B., Teo, T.-A., Jayakumar, S., Faizal, M., & Ahuja, J. (2018). International Responses to Fake News. JSTOR. http://www.jstor.org/stable/resrep17648.8
+
+Vosoughi, S., Roy, D., & Aral, S. (2018). The spread of true and false news online. Science, 359(6380), 1146–1151. https://doi.org/10.1126/science.aap9559
+
+Zhou, X., & Zafarani, R. (2020). A Survey of Fake News: Fundamental Theories, Detection Methods, and Opportunities. ACM Computing Surveys, 53(5). https://doi.org/10.1145/3395046
 
