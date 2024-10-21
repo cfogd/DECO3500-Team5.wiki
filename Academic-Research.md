@@ -1,27 +1,26 @@
 # Fake News Research
+## Fake news problem space
+* Fake news: a combination of authenticity, intention, and news. The intentional or otherwise sharing of misinformation or information that doesn’t contain the entire unbiased truth (Zhou, et al., 2021)
+* Issues with software detecting if a statement is fake news - especially when the statement is on the spectrum of true to false, or a section of text that has multiple true or false statements in it (Rajalaxmi, et al., 2022)
 
-##Fake news problem space:
-Fake news: a combination of authenticity, intention, and news. The intentional or otherwise sharing of misinformation or information that doesn’t contain the entire unbiased truth (Zhou, et al., 2021)
-Issues with software detecting if a statement is fake news - especially when the statement is on the spectrum of true to false, or a section of text that has multiple true or false statements in it (Rajalaxmi, et al., 2022)
+## Fake news and people
+* People share fake news (Tandoc, et al., 2018)
+* People believe fake news (Tandoc, et al., 2018)
+* People make concrete decisions, and actions based on fake news (Tandoc, et al., 2018)
 
-##Fake news and people:
-People share fake news
-People believe fake news
-People make concrete decisions, and actions based on fake news (Tandoc, et al., 2018)
-
-##Target audience:
-Young, educated people who regularly participate in an online social community
-Higher level of self belief in their ability to detect fake news than what is observed (Stephansen, et al., 2014)
-Not aware of how much fake news they are exposed to/ how much fake news is out there (Stephansen, et al., 2014)
-Do not have time or desire to sit and learn about how to detect fake news
+## Target audience
+**Young, educated people who regularly participate in an online social community**
+* Higher level of self belief in their ability to detect fake news than what is observed (Stephansen, et al., 2014)
+* Not aware of how much fake news they are exposed to/ how much fake news is out there (Stephansen, et al., 2014)
+* Do not have time or desire to sit and learn about how to detect fake news
 
 
-## Behaviours we want to target:
-Make it a behaviour that young people are becoming more critical about the media they are consuming
-Propagating fake news further by sharing fake news with  their social circle
-Recognition, and critical analysis of media
-Belief of fake news
-Concrete actions based on fake news
+## Behaviours we want to target
+1. Make it a behaviour that young people are becoming more critical about the media they are consuming
+1. Reduce the propagation from fake news by sharing fake news with  their social circle
+1. Continual and active user recognition, and critical analysis of media
+1. User belief of fake news
+1. User performing concrete actions based on fake news
 
 
 ## Existing Work
