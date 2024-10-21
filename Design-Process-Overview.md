@@ -39,6 +39,9 @@ Figure 6. Brainstorming Activity - image of the whiteboard during the brainstorm
 
 The second stage was our preparation for the first standup presentation and at this point our design process was predominantly focused around gathering the information on which to build our ideas from. This stage involved a lot of information gathering via interviews and a probe, and a lot of summarisation in order to use the information gathered effectively.
 We came up with two different prototypes in this stage, one for Fabricate and one for an eye-tracking validity checker, however only Fabricate got further developed into a paper prototype. This is also the point in which the wiki started to be utilised in order to record our progress.
+
+![User Research Planning](https://github.com/cfogd/DECO3500-Team5/blob/main/wiki-images/User%20research%20planning.png?raw=true)
+Figure 7. User Research Planning - image of the whiteboard during the user research stage
  
 The third stage was the preparation for the second standup and this was the stage where we finally had something concrete to iterate on so we kept refining the design and performing user research. A Figma model was made for the group to have people perform talk aloud interviews and we started to figure out what rules for the game we wanted to stick with as we had so many different ideas for how the game would play out. Towards the end of this stage, the information previously gathered was combined into a coded prototype with limited functionality.
 
